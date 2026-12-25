@@ -1,0 +1,1679 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client Reviews | LINKIFY</title>
+<meta name="description" content="Share your experience with LINKIFY guest posting and SEO services.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --blue: #42b9e9;
+    --blue-dark: #0797d5;
+    --navy: #10264a;
+    --green: #20c968;
+    --text: #27364b;
+    --muted: #8794a7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #fbfdff;
+    color: var(--text);
+}
+
+/* HEADER */
+
+.site-header {
+    height: 68px;
+    background: rgba(255,255,255,.97);
+    border-top: 3px solid #1689f5;
+    box-shadow: 0 4px 18px rgba(10,40,80,.07);
+    position: relative;
+    z-index: 10;
+}
+
+.header-container {
+    max-width: 1120px;
+    height: 100%;
+    margin: auto;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    color: var(--navy);
+    font-family: Manrope, sans-serif;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.brand-icon {
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    color: white;
+    background: linear-gradient(135deg,#087cf0,#13c9e8);
+    font-size: 21px;
+    box-shadow: 0 5px 13px #087cf044;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.main-nav a {
+    color: #26364d;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 8px 0;
+    transition: .2s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #078fc9;
+}
+
+.main-nav a.active {
+    border-bottom: 2px solid #18bde4;
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: transparent;
+    color: var(--navy);
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.review-hero {
+    min-height: 260px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 48px 20px 80px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(115deg,#40b8e8,#51c5ee 55%,#36aee4);
+}
+
+.review-hero::before,
+.review-hero::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(255,255,255,.19);
+    border-radius: 50%;
+}
+
+.review-hero::before {
+    width: 340px;
+    height: 340px;
+    left: -100px;
+    top: -200px;
+}
+
+.review-hero::after {
+    width: 450px;
+    height: 450px;
+    right: -130px;
+    bottom: -310px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 6px 15px;
+    margin-bottom: 13px;
+    border: 1px solid rgba(255,255,255,.4);
+    border-radius: 30px;
+    background: rgba(255,255,255,.12);
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.review-hero h1 {
+    font-family: Manrope, sans-serif;
+    font-size: clamp(30px,4vw,43px);
+    font-weight: 800;
+    letter-spacing: -.8px;
+    margin-bottom: 10px;
+    text-shadow: 0 3px 10px rgba(0,50,90,.12);
+}
+
+.review-hero p {
+    max-width: 470px;
+    margin: auto;
+    color: rgba(255,255,255,.95);
+    font-size: 13px;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+/* WAVE */
+
+.review-wave {
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 65px;
+}
+
+.review-wave path {
+    fill: #fbfdff;
+}
+
+/* MAIN REVIEW AREA */
+
+.review-section {
+    padding: 30px 20px 85px;
+}
+
+.review-container {
+    width: 100%;
+    max-width: 490px;
+    margin: auto;
+}
+
+/* RATING CARD */
+
+.rating-summary {
+    width: 235px;
+    margin: 0 auto 27px;
+    padding: 15px 18px;
+    border: 1px solid #edf1f5;
+    border-radius: 13px;
+    background: white;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(20,55,95,.045);
+    transition: .25s;
+}
+
+.rating-summary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(20,55,95,.09);
+}
+
+.rating-stars {
+    color: #ffb21c;
+    font-size: 19px;
+    letter-spacing: 3px;
+    margin-bottom: 4px;
+}
+
+.rating-summary p {
+    color: #45566d;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* FORM CARD */
+
+.review-form-card {
+    padding: 28px 30px 23px;
+    border: 1px solid #e9eef4;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 15px 45px rgba(20,55,95,.075);
+}
+
+.form-icon {
+    width: 43px;
+    height: 43px;
+    margin: 0 auto 10px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    color: #079ed2;
+    background: #eaf9ff;
+    font-size: 20px;
+}
+
+.review-form-card h2 {
+    margin-bottom: 5px;
+    text-align: center;
+    font-family: Manrope, sans-serif;
+    font-size: 21px;
+    font-weight: 800;
+    color: var(--navy);
+}
+
+.form-subtitle {
+    margin-bottom: 23px;
+    text-align: center;
+    color: #8794a7;
+    font-size: 11px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    color: #273a55;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid #e0e6ed;
+    border-radius: 8px;
+    background: #fbfcfe;
+    color: #34445a;
+    padding: 12px 13px;
+    font-family: Inter, sans-serif;
+    font-size: 11px;
+    outline: none;
+    transition: .2s;
+}
+
+.form-group input,
+.form-group select {
+    height: 42px;
+}
+
+.form-group textarea {
+    height: 95px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #43b9e8;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(67,185,232,.12);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #9aa6b6;
+}
+
+/* SUBMIT BUTTON */
+
+.submit-review-btn {
+    width: 100%;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(100deg,#20c968,#14b95e);
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .5px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(32,201,104,.17);
+    transition: .25s;
+}
+
+.submit-review-btn:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(100deg,#16b85b,#0ca64f);
+    box-shadow: 0 9px 20px rgba(32,201,104,.27);
+}
+
+.whatsapp-icon {
+    font-size: 17px;
+}
+
+.form-note {
+    margin-top: 12px;
+    text-align: center;
+    color: #98a3b2;
+    font-size: 9px;
+    line-height: 1.6;
+}
+
+.form-error {
+    color: #d32f2f;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 11px;
+}
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+
+    .header-container {
+        padding: 0 18px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        padding: 18px 22px;
+        background: white;
+        box-shadow: 0 8px 20px rgba(0,0,0,.08);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .main-nav.show {
+        display: flex;
+    }
+
+    .main-nav a {
+        font-size: 13px;
+    }
+
+    .review-hero {
+        min-height: 235px;
+        padding-top: 40px;
+    }
+
+    .review-section {
+        padding: 25px 16px 60px;
+    }
+
+    .review-container {
+        max-width: 450px;
+    }
+
+    .review-form-card {
+        padding: 25px 20px 20px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .brand-logo {
+        font-size: 18px;
+    }
+
+    .review-hero h1 {
+        font-size: 28px;
+    }
+
+    .review-form-card {
+        padding: 22px 16px;
+    }
+}
+
+/* CLIENT TESTIMONIALS SECTION */
+
+.client-testimonials {
+    width: 100%;
+    padding: 45px 20px 65px;
+    background: #fbfdfb;
+}
+
+.testimonials-container {
+    max-width: 490px;
+    margin: 0 auto;
+}
+
+.client-reviews-heading {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.client-reviews-heading h2 {
+    font-family: "Manrope", sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    color: #10264a;
+    margin-bottom: 5px;
+}
+
+.client-reviews-heading p {
+    color: #8794a7;
+    font-size: 10px;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.testimonial-card {
+    min-height: 150px;
+    padding: 14px 12px;
+    background: #ffffff;
+    border: 1px solid #e9edf1;
+    border-radius: 11px;
+    box-shadow: 0 4px 14px rgba(15, 40, 70, .035);
+    transition: all .25s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 22px rgba(15, 40, 70, .09);
+    border-color: #ccecf7;
+}
+
+.testimonial-header {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 10px;
+}
+
+.client-avatar {
+    width: 31px;
+    height: 31px;
+    min-width: 31px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 800;
+    font-family: "Manrope", sans-serif;
+}
+
+.avatar-blue {
+    background: linear-gradient(135deg, #075d82, #13a5c4);
+}
+
+.avatar-orange {
+    background: linear-gradient(135deg, #f08035, #ffb16d);
+}
+
+.avatar-cyan {
+    background: linear-gradient(135deg, #05a9c5, #70d9e5);
+}
+
+.avatar-dark {
+    background: linear-gradient(135deg, #102c50, #26739b);
+}
+
+.avatar-yellow {
+    background: linear-gradient(135deg, #e2b94c, #f5df9b);
+    color: #17314d;
+}
+
+.client-details {
+    min-width: 0;
+}
+
+.client-details h3 {
+    color: #152b49;
+    font-size: 10px;
+    font-weight: 800;
+    margin-bottom: 3px;
+    font-family: "Manrope", sans-serif;
+}
+
+.client-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.verified {
+    color: #11a9c5;
+    font-size: 7px;
+    font-weight: 700;
+}
+
+.verified::before {
+    content: "✓ ";
+}
+
+.testimonial-card .stars {
+    color: #f5b51b;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.testimonial-text {
+    color: #5d6877;
+    font-size: 9px;
+    line-height: 1.65;
+    margin-bottom: 9px;
+}
+
+.client-role {
+    display: block;
+    color: #9aa4b0;
+    font-size: 8px;
+}
+
+.sample-disclaimer {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 9px;
+    color: #8794a7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 500px) {
+    .client-testimonials {
+        padding: 35px 14px 50px;
+    }
+
+    .testimonials-container {
+        max-width: 400px;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .testimonial-card {
+        min-height: auto;
+        padding: 16px;
+    }
+
+    .client-details h3 {
+        font-size: 12px;
+    }
+
+    .testimonial-text {
+        font-size: 11px;
+    }
+
+    .client-role {
+        font-size: 9px;
+    }
+}
+
+/* =================================
+   LINKIFY PREMIUM FOOTER
+================================= */
+
+.linkify-footer {
+    width: 100%;
+    background: #fff3e2;
+    padding: 75px 25px 0;
+    color: #26364b;
+}
+
+.footer-container {
+    max-width: 610px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.25fr .8fr 1.5fr;
+    gap: 38px;
+    padding-bottom: 42px;
+}
+
+/* COMPANY */
+
+.footer-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 17px;
+    color: #142b4a;
+    text-decoration: none;
+    font-family: "Manrope", sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.footer-logo-icon {
+    width: 20px;
+    height: 20px;
+    display: grid;
+    place-items: center;
+    color: #13a9d1;
+    font-size: 19px;
+    font-weight: 900;
+}
+
+.footer-description {
+    color: #647084;
+    font-size: 9px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* SOCIAL ICONS */
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.footer-socials a {
+    width: 20px;
+    height: 20px;
+    display: grid;
+    place-items: center;
+    background: #fff;
+    border-radius: 50%;
+    color: #168ac1;
+    font-size: 9px;
+    font-weight: 800;
+    text-decoration: none;
+    box-shadow: 0 2px 6px #00000008;
+    transition: .2s;
+}
+
+.footer-socials a:hover {
+    transform: translateY(-3px);
+    background: #e5f8ff;
+}
+
+/* QUICK LINKS */
+
+.footer-quick-links h3,
+.footer-contact h3 {
+    position: relative;
+    display: inline-block;
+    color: #172c49;
+    font-family: "Manrope", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.footer-quick-links h3::after,
+.footer-contact h3::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 25px;
+    height: 2px;
+    background: #e8b93e;
+}
+
+.footer-quick-links ul {
+    list-style: none;
+}
+
+.footer-quick-links li {
+    margin-bottom: 9px;
+}
+
+.footer-quick-links a {
+    color: #657186;
+    font-size: 9px;
+    text-decoration: none;
+    transition: .2s;
+}
+
+.footer-quick-links a:hover {
+    color: #079fce;
+    padding-left: 3px;
+}
+
+/* CONTACT */
+
+.footer-contact-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin-bottom: 12px;
+}
+
+.footer-contact-icon {
+    width: 19px;
+    height: 19px;
+    flex: 0 0 19px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e2f8fc;
+    color: #09a6ca;
+    font-size: 9px;
+}
+
+.footer-contact-row small {
+    display: block;
+    color: #a0a6af;
+    font-size: 7px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.footer-contact-row strong,
+.footer-contact-row p,
+.footer-contact-row a {
+    color: #26364b;
+    font-size: 9px;
+    font-weight: 600;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.footer-contact-row a:hover {
+    color: #079fce;
+}
+
+/* FREELANCE BUTTONS */
+
+.footer-platforms {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.footer-platforms a {
+    min-width: 62px;
+    padding: 6px 9px;
+    border: 1px solid #e1e7e8;
+    border-radius: 4px;
+    background: white;
+    color: #239b63;
+    text-align: center;
+    font-size: 8px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: .2s;
+}
+
+.footer-platforms a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px #00000010;
+}
+
+/* BOTTOM BAR */
+
+.footer-bottom {
+    max-width: 610px;
+    min-height: 53px;
+    margin: auto;
+    padding: 13px 0;
+    border-top: 1px solid #eadbc6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.footer-bottom p {
+    color: #778092;
+    font-size: 8px;
+}
+
+.footer-payments {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.footer-payments span {
+    width: 35px;
+    height: 18px;
+    display: grid;
+    place-items: center;
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 3px;
+    font-size: 8px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.visa {
+    color: #17458b;
+}
+
+.amex {
+    color: #1976a6;
+}
+
+.mastercard {
+    position: relative;
+}
+
+.mastercard i,
+.mastercard b {
+    position: absolute;
+    width: 11px;
+    height: 11px;
+    top: 3px;
+    border-radius: 50%;
+}
+
+.mastercard i {
+    left: 7px;
+    background: #eb4938;
+}
+
+.mastercard b {
+    right: 7px;
+    background: #f2a323;
+    mix-blend-mode: multiply;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .linkify-footer {
+        padding: 45px 22px 0;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 20px;
+        padding-bottom: 30px;
+    }
+
+    .footer-company {
+        grid-column: 1 / -1;
+    }
+
+    .footer-contact {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 0;
+    }
+}
+
+@media (max-width: 360px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-company,
+    .footer-contact {
+        grid-column: auto;
+    }
+}
+
+.linkify-footer {
+    width: 100%;
+    background: #fff3e4;
+    padding: 65px 20px 0;
+    font-family: "Inter", sans-serif;
+    color: #26364b;
+}
+
+.footer-container {
+    max-width: 610px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.25fr .8fr 1.5fr;
+    gap: 32px;
+    padding-bottom: 32px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 15px;
+    text-decoration: none;
+    color: #172c49;
+    font-family: "Manrope", sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.footer-logo-icon {
+    color: #09a9d2;
+    font-size: 21px;
+    font-weight: 900;
+}
+
+.footer-description {
+    color: #5f6b7c;
+    font-size: 8px;
+    line-height: 1.7;
+    margin-bottom: 13px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 7px;
+}
+
+.footer-socials a {
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: white;
+    color: #168ac1;
+    text-decoration: none;
+    font-size: 8px;
+    font-weight: 800;
+    box-shadow: 0 2px 5px #00000008;
+}
+
+.footer-quick-links h3,
+.footer-contact h3 {
+    position: relative;
+    font-family: "Manrope", sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    color: #182c47;
+    margin-bottom: 16px;
+}
+
+.footer-quick-links h3::after,
+.footer-contact h3::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 23px;
+    height: 2px;
+    background: #e5b93f;
+}
+
+.footer-quick-links ul {
+    list-style: none;
+}
+
+.footer-quick-links li {
+    margin-bottom: 8px;
+}
+
+.footer-quick-links a {
+    font-size: 8px;
+    color: #687386;
+    text-decoration: none;
+}
+
+.footer-quick-links a:hover {
+    color: #079fce;
+}
+
+.footer-contact-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.footer-contact-icon {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #e5f8fb;
+    color: #08a6c8;
+    font-size: 8px;
+}
+
+.footer-contact-row small {
+    display: block;
+    color: #9aa3ad;
+    font-size: 6px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.footer-contact-row strong,
+.footer-contact-row p,
+.footer-contact-row a {
+    color: #29394e;
+    font-size: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.footer-platforms {
+    display: flex;
+    gap: 7px;
+    margin-top: 13px;
+}
+
+.footer-platforms a {
+    min-width: 54px;
+    padding: 5px 8px;
+    text-align: center;
+    border-radius: 3px;
+    border: 1px solid #e3e7e8;
+    background: white;
+    color: #269b63;
+    font-size: 8px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.footer-bottom {
+    max-width: 610px;
+    min-height: 53px;
+    margin: auto;
+    border-top: 1px solid #eadbc6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.footer-bottom p {
+    color: #788294;
+    font-size: 8px;
+}
+
+.footer-payments {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.footer-payments span {
+    width: 35px;
+    height: 18px;
+    display: grid;
+    place-items: center;
+    background: white;
+    border: 1px solid #e7e7e7;
+    border-radius: 3px;
+    font-size: 8px;
+    font-weight: 900;
+}
+
+.visa { color: #17458b; }
+.amex { color: #1976a6; }
+
+.mastercard {
+    position: relative;
+}
+
+.mastercard i,
+.mastercard b {
+    position: absolute;
+    width: 11px;
+    height: 11px;
+    top: 3px;
+    border-radius: 50%;
+}
+
+.mastercard i {
+    left: 7px;
+    background: #eb4938;
+}
+
+.mastercard b {
+    right: 7px;
+    background: #f2a323;
+    mix-blend-mode: multiply;
+}
+
+@media(max-width:600px) {
+    .linkify-footer {
+        padding: 40px 20px 0;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px 18px;
+    }
+
+    .footer-company,
+    .footer-contact {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+        padding: 14px 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+    <div class="header-container">
+
+        <a href="index.html" class="brand-logo">
+            <span class="brand-icon">L</span>
+            <span>LINKIFY</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button"
+                aria-label="Toggle navigation">☰</button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="premium.html">Services⌄</a>
+            <a href="about.html">About Us</a>
+            <a href="team.html">Team</a>
+            <a href="review.html" class="active">Reviews</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="review-hero">
+
+    <div class="hero-content">
+
+        <span class="hero-tag">YOUR FEEDBACK MATTERS</span>
+
+        <h1>Client Reviews</h1>
+
+        <p>
+            Real feedback from real clients. See what businesses around the
+            world say about our guest posting and SEO services.
+        </p>
+
+    </div>
+
+    <svg class="review-wave" viewBox="0 0 1440 120"
+         preserveAspectRatio="none">
+        <path d="M0,35 C180,0 330,35 480,65 C650,100 790,90 960,65 C1140,35 1290,40 1440,65 L1440,120 L0,120 Z"></path>
+    </svg>
+
+</section>
+
+<!-- REVIEW FORM -->
+<section class="review-section">
+
+    <div class="review-container">
+
+        <div class="rating-summary">
+            <div class="rating-stars">★★★★★</div>
+            <p>4.8/5 based on client satisfaction</p>
+        </div>
+
+        <div class="review-form-card">
+
+            <div class="form-icon">✎</div>
+
+            <h2>Add Your Review</h2>
+
+            <p class="form-subtitle">
+                We would love to hear about your experience with LINKIFY.
+            </p>
+
+            <form id="reviewForm">
+
+                <div class="form-group">
+                    <label for="reviewName">Your Name</label>
+                    <input
+                        type="text"
+                        id="reviewName"
+                        placeholder="Enter your name"
+                        maxlength="80"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reviewRating">Your Rating</label>
+                    <select id="reviewRating" required>
+                        <option value="5">★★★★★ 5 Stars</option>
+                        <option value="4">★★★★☆ 4 Stars</option>
+                        <option value="3">★★★☆☆ 3 Stars</option>
+                        <option value="2">★★☆☆☆ 2 Stars</option>
+                        <option value="1">★☆☆☆☆ 1 Star</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="reviewMessage">Your Review</label>
+                    <textarea
+                        id="reviewMessage"
+                        placeholder="Write your review here..."
+                        maxlength="1000"
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="submit-review-btn">
+                    <span class="whatsapp-icon">◉</span>
+                    SUBMIT REVIEW VIA WHATSAPP
+                </button>
+
+                <p class="form-note">
+                    Clicking submit will open WhatsApp with your review
+                    pre-filled. We will add it to this page manually
+                    after verification.
+                </p>
+
+                <p class="form-error" id="formError" hidden></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WHAT OUR CLIENTS SAY -->
+
+<section class="client-testimonials">
+
+    <div class="testimonials-container">
+
+        <div class="client-reviews-heading">
+            <h2>What Our Clients Say</h2>
+            <p>Real experiences and honest feedback from our valued clients.</p>
+        </div>
+
+        <div class="testimonials-grid">
+
+            <!-- REVIEW 1 -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="client-avatar avatar-blue">D</div>
+                    <div class="client-details">
+                        <h3>Daniel Carter</h3>
+                        <div class="client-meta">
+                            <span class="verified">Verified Client</span>
+                            <span class="stars">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    LINKIFY delivered excellent SEO improvements for my business website.
+                    I noticed better rankings, stronger visibility, and more organic traffic
+                    within a short time.
+                </p>
+                <span class="client-role">Digital Marketer</span>
+            </div>
+
+            <!-- REVIEW 2 -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="client-avatar avatar-orange">S</div>
+                    <div class="client-details">
+                        <h3>Sophia Walker</h3>
+                        <div class="client-meta">
+                            <span class="verified">Verified Client</span>
+                            <span class="stars">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    Very professional service. The guest posting and backlink strategy
+                    was clear, effective, and helped improve my website authority.
+                </p>
+                <span class="client-role">E-commerce Store Owner</span>
+            </div>
+
+            <!-- REVIEW 3 -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="client-avatar avatar-dark">M</div>
+                    <div class="client-details">
+                        <h3>Michael Adams</h3>
+                        <div class="client-meta">
+                            <span class="verified">Verified Client</span>
+                            <span class="stars">★★★★☆</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    Great communication and solid SEO knowledge. My website started
+                    performing better in search results and the work was delivered on time.
+                </p>
+                <span class="client-role">Blogger & Content Creator</span>
+            </div>
+
+            <!-- REVIEW 4 -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="client-avatar avatar-orange">A</div>
+                    <div class="client-details">
+                        <h3>Ahmed Reza</h3>
+                        <div class="client-meta">
+                            <span class="verified">Verified Client</span>
+                            <span class="stars">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    Bohat achi SEO service mili. Website ranking improve hui,
+                    backlinks quality wale thay, aur overall kaam professional
+                    tareeqay se complete hua.
+                </p>
+                <span class="client-role">Tech Startup Founder</span>
+            </div>
+
+            <!-- REVIEW 5 -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="client-avatar avatar-cyan">A</div>
+                    <div class="client-details">
+                        <h3>Ayesha Khan</h3>
+                        <div class="client-meta">
+                            <span class="verified">Verified Client</span>
+                            <span class="stars">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    Content writing aur off-page SEO dono achay thay.
+                    Work smooth raha aur results ne meri expectations
+                    ko exceed kiya. Highly recommended.
+                </p>
+                <span class="client-role">Academic Writer</span>
+            </div>
+
+            <!-- REVIEW 6 -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="client-avatar avatar-blue">J</div>
+                    <div class="client-details">
+                        <h3>James Thornton</h3>
+                        <div class="client-meta">
+                            <span class="verified">Verified Client</span>
+                            <span class="stars">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    The team at LINKIFY took time to understand our niche before placing links.
+                    Every guest post felt natural and the websites were relevant.
+                </p>
+                <span class="client-role">SaaS Product Manager</span>
+            </div>
+
+            <!-- REVIEW 7 -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="client-avatar avatar-cyan">F</div>
+                    <div class="client-details">
+                        <h3>Fatima Noor</h3>
+                        <div class="client-meta">
+                            <span class="verified">Verified Client</span>
+                            <span class="stars">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    Mujhe apne health blog ke liye niche-relevant backlinks chahiye thay.
+                    LINKIFY ne relevant websites par guest posts karwaye.
+                </p>
+                <span class="client-role">Health & Wellness Blogger</span>
+            </div>
+
+            <!-- REVIEW 8 -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="client-avatar avatar-dark">L</div>
+                    <div class="client-details">
+                        <h3>Lucas Bennett</h3>
+                        <div class="client-meta">
+                            <span class="verified">Verified Client</span>
+                            <span class="stars">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    I was skeptical about link building at first, but the process was
+                    clear and professional. Communication was excellent.
+                </p>
+                <span class="client-role">Local Business Owner</span>
+            </div>
+
+            <!-- REVIEW 9 -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="client-avatar avatar-yellow">S</div>
+                    <div class="client-details">
+                        <h3>Sarah Mitchell</h3>
+                        <div class="client-meta">
+                            <span class="verified">Verified Client</span>
+                            <span class="stars">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    I refer my clients to LINKIFY for their link building needs.
+                    Consistent quality, transparent reporting, and timely delivery.
+                </p>
+                <span class="client-role">Freelance SEO Consultant</span>
+            </div>
+
+        </div>
+
+        <p class="sample-disclaimer">
+            Sample testimonial content. Replace with genuine client reviews
+            and obtain permission before publishing.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- LINKIFY FOOTER -->
+
+<footer class="linkify-footer">
+
+    <div class="footer-container">
+
+        <!-- COMPANY -->
+        <div class="footer-company">
+
+            <a href="index.html" class="footer-brand">
+                <span class="footer-logo-icon">L</span>
+                <span>LINKIFY</span>
+            </a>
+
+            <p class="footer-description">
+                LINKIFY offers fast, affordable and high-quality
+                guest posts with contextual backlinks from high
+                authority relevant niche websites.
+            </p>
+
+            <div class="footer-socials">
+
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="Instagram">◎</a>
+                <a href="#" aria-label="LinkedIn">in</a>
+
+                <a href="https://wa.me/923464617796"
+                   aria-label="WhatsApp">◉</a>
+
+                <a href="#" aria-label="Social">●</a>
+                <a href="#" aria-label="Upwork">Up</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUICK LINKS -->
+        <div class="footer-quick-links">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="terms.html">Terms of Service</a></li>
+                <li><a href="refund-policy.html">Refund Policy</a></li>
+                <li><a href="delivery-policy.html">Delivery Policy</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+
+        </div>
+
+
+        <!-- CONTACT -->
+        <div class="footer-contact">
+
+            <h3>Contact Us</h3>
+
+            <div class="footer-contact-row">
+                <span class="footer-contact-icon">●</span>
+                <div>
+                    <small>COMPANY</small>
+                    <strong>LINKIFY Guest Posting Agency</strong>
+                </div>
+            </div>
+
+            <div class="footer-contact-row">
+                <span class="footer-contact-icon">⌖</span>
+                <div>
+                    <small>ADDRESS</small>
+                    <p>Bahawalnagar, Pakistan</p>
+                </div>
+            </div>
+
+            <div class="footer-contact-row">
+                <span class="footer-contact-icon">✉</span>
+                <div>
+                    <small>EMAIL</small>
+                    <a href="mailto:linkifyofficial13@gmail.com">
+                        linkifyofficial13@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-contact-row">
+                <span class="footer-contact-icon">◉</span>
+                <div>
+                    <small>WHATSAPP</small>
+                    <a href="https://wa.me/923464617796">
+                        +92 346 4617796
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-platforms">
+
+                <a href="#">● Fiverr</a>
+                <a href="#">Upwork</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+
+        <p>
+            Copyright © 2026 LINKIFY. All rights reserved.
+        </p>
+
+        <div class="footer-payments">
+
+            <span class="visa">VISA</span>
+
+            <span class="mastercard">
+                <i></i>
+                <b></b>
+            </span>
+
+            <span class="amex">AMEX</span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script>
+
+// MOBILE NAVIGATION
+const menuToggle = document.getElementById("menuToggle");
+const mainNav = document.getElementById("mainNav");
+
+menuToggle.addEventListener("click", function() {
+    mainNav.classList.toggle("show");
+});
+
+// REVIEW FORM
+const reviewForm = document.getElementById("reviewForm");
+const formError = document.getElementById("formError");
+
+reviewForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    if (!reviewForm.reportValidity()) return;
+
+    const name = document.getElementById("reviewName").value.trim();
+    const rating = document.getElementById("reviewRating").value;
+    const message = document.getElementById("reviewMessage").value.trim();
+
+    if (!name || !message) {
+        formError.textContent = "Please complete all fields.";
+        formError.hidden = false;
+        return;
+    }
+
+    formError.hidden = true;
+
+    const stars = "★".repeat(Number(rating));
+
+    const whatsappMessage =
+        "Hello LINKIFY Team,\n\n" +
+        "I would like to submit my review.\n\n" +
+        "Name: " + name + "\n" +
+        "Rating: " + stars + " (" + rating + "/5)\n\n" +
+        "Review:\n" + message + "\n\nThank you!";
+
+    const whatsappURL =
+        "https://wa.me/923464617796?text=" +
+        encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
+
+});
+
+</script>
+
+</body>
+</html>
