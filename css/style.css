@@ -44,7 +44,7 @@ body {
 
 .logo-text {
     font-family: Manrope, sans-serif;
-    font-size: 23px;
+    font-size: 28.8px;
     font-weight: 800;
     margin-right:5rem ;
     letter-spacing: -1px;
@@ -88,7 +88,7 @@ img {
 .tag {
     display: inline-block;
     color: var(--cyan);
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     letter-spacing: 1.5px;
     margin-bottom: 13px;
@@ -96,13 +96,13 @@ img {
 }
 
 .section-heading h2 {
-    font-size: clamp(28px, 4vw, 40px);
+    font-size: clamp(35px, 4vw, 50px);
     font-weight: 800;
     margin-bottom: 13px;
 }
 
 .section-heading p {
-    font-size: 14px;
+    font-size: 17.5px;
     color: var(--text);
 }
 
@@ -112,9 +112,9 @@ img {
     justify-content: center;
     padding: 12px 25px;
     border-radius: 30px;
-    background: var(--yellow);
+    background: #10B77F;
     color: #171b3e;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     border: 0;
     transition: .25s;
@@ -152,7 +152,7 @@ img {
     align-items: center;
     gap: 10px;
     font-family: Manrope, sans-serif;
-    font-size: 17px;
+    font-size: 21.2px;
     font-weight: 800;
     color: #202b40;
     margin-right: 5rem;
@@ -160,7 +160,7 @@ img {
 
 .logo-symbol {
     color: #ed1c24;
-    font-size: 27px;
+    font-size: 33.8px;
     font-weight: 900;
     font-style: italic;
 }
@@ -175,7 +175,7 @@ img {
 .linkify-navigation > a,
 .nav-dropdown > a {
     color: #3d4657;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 700;
     white-space: nowrap;
     
@@ -203,7 +203,7 @@ img {
 .dropdown-menu a {
     display: block;
     padding: 9px;
-    font-size: 11px;
+    font-size: 13.8px;
     color: #303b50;
 }
 
@@ -213,7 +213,7 @@ img {
     display: none;
     border: 0;
     background: none;
-    font-size: 24px;
+    font-size: 30px;
     color: #202b40;
     cursor: pointer;
 }
@@ -223,7 +223,7 @@ img {
 .linkify-hero {
     position: relative;
     min-height: 555px;
-    background: #dff7fa;
+    background: #FBFCFD;
     overflow: hidden;
     padding: 70px 20px 95px;
 }
@@ -244,18 +244,18 @@ img {
 
 .hero-badge {
     display: inline-block;
-    background: #ffc928;
+    background: #10B77F;
     color: white;
     padding: 3px 11px;
     border-radius: 20px;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 800;
     margin-bottom: 13px;
 }
 
 .hero-left h1 {
     font-family: Manrope, sans-serif;
-    font-size: 34px;
+    font-size: 42.5px;
     line-height: 1.04;
     letter-spacing: -.8px;
     font-weight: 800;
@@ -270,7 +270,7 @@ img {
 
 .hero-description {
     color: #58677c;
-    font-size: 12.5px;
+    font-size: 15.6px;
     line-height: 1.6;
     max-width: 355px;
     margin-bottom: 14px;
@@ -283,18 +283,18 @@ img {
 
 .hero-button {
     display: inline-block;
-    background: #ffbd08;
+    background:#10B77F;
     color: white;
     border-radius: 30px;
     padding: 9px 22px;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
     box-shadow: 0 5px 12px rgba(255,189,8,.2);
     transition: .25s;
 }
 
 .hero-button:hover {
-    background: #eaa900;
+   
     transform: translateY(-2px);
 }
 
@@ -310,7 +310,7 @@ img {
     width: 333px;
     height: 333px;
     border-radius: 50%;
-    background: #ffc91d;
+    background: #10B77F;
     position: absolute;
     top: 50%;
     left: 50%;
@@ -336,7 +336,7 @@ img {
     display: flex;
     align-items: center;
     gap: 8px;
-    font-size: 6px;
+    font-size: 7.5px;
     font-weight: 700;
     color: #48566b;
     white-space: nowrap;
@@ -363,8 +363,8 @@ img {
     justify-content: center;
 }
 
-.metric small { font-size: 5.5px; }
-.metric strong { font-size: 12px; }
+.metric small { font-size: 6.9px; }
+.metric strong { font-size: 15px; }
 
 .metric-blue { background: #1688dc; }
 .metric-green { background: #17a99a; }
@@ -386,7 +386,7 @@ img {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    font-size: 5px;
+    font-size: 6.2px;
     color: #8894a6;
 }
 
@@ -398,7 +398,7 @@ img {
 .chart-footer {
     display: flex;
     justify-content: space-between;
-    font-size: 5px;
+    font-size: 6.2px;
     color: #8b96a6;
 }
 
@@ -433,7 +433,7 @@ img {
     border-radius: 6px;
     display: grid;
     place-items: center;
-    font-size: 15px;
+    font-size: 18.8px;
     font-weight: 800;
 }
 
@@ -449,13 +449,13 @@ img {
 
 .order-card small {
     display: block;
-    font-size: 8px;
+    font-size: 10px;
     color: #8b94a3;
 }
 
 .order-card strong {
     display: block;
-    font-size: 10px;
+    font-size: 12.5px;
     color: #253044;
 }
 
@@ -497,7 +497,7 @@ img {
 .trusted-container h4 {
     color: #657187;
     font-family: 'Manrope', sans-serif;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 800;
     letter-spacing: 0.8px;
     margin: 0 0 20px;
@@ -523,7 +523,7 @@ img {
     flex: 0 0 auto;
     color: #999999;
     font-family: Arial, sans-serif;
-    font-size: 7px;
+    font-size: 8.8px;
     font-weight: 700;
     line-height: 1.4;
     opacity: 0.75;
@@ -533,24 +533,24 @@ img {
 
 .logo-ri {
     font-family: Georgia, serif;
-    font-size: 15px;
+    font-size: 18.8px;
     border: 1px solid #aaa;
     padding: 4px;
 }
 
 .logo-gigwise {
-    font-size: 21px;
+    font-size: 26.2px;
     font-weight: 900;
     letter-spacing: -1.5px;
 }
 
 .logo-az {
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 400;
 }
 
 .logo-radar {
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 900;
     transform: rotate(-5deg);
 }
@@ -563,7 +563,7 @@ img {
     border-radius: 50%;
     background: #ffffff;
     color: #8490a0;
-    font-size: 17px;
+    font-size: 21.2px;
     line-height: 14px;
     cursor: pointer;
     display: flex;
@@ -588,7 +588,7 @@ img {
     }
 
     .trusted-container h4 {
-        font-size: 8px;
+        font-size: 10px;
         line-height: 1.6;
     }
 
@@ -676,14 +676,14 @@ img {
 .experience-badge strong {
     color: #00b8d0;
     font-family: 'Manrope', sans-serif;
-    font-size: 17px;
+    font-size: 21.2px;
     font-weight: 800;
     line-height: 1.2;
 }
 
 .experience-badge span {
     color: #536174;
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 600;
     line-height: 1.3;
     margin-top: 2px;
@@ -699,7 +699,7 @@ img {
 .about-subtitle {
     display: block;
     color: #00aeca;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
     letter-spacing: 0.6px;
     margin-bottom: 10px;
@@ -708,7 +708,7 @@ img {
 .about-content h2 {
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 25px;
+    font-size: 31.2px;
     font-weight: 800;
     line-height: 1.3;
     margin: 0 0 12px;
@@ -716,7 +716,7 @@ img {
 
 .about-description {
     color: #68758a;
-    font-size: 11px;
+    font-size: 13.8px;
     line-height: 1.8;
     margin-bottom: 17px;
 }
@@ -741,7 +741,7 @@ img {
     display: block;
     color: #00b8d0;
     font-family: 'Manrope', sans-serif;
-    font-size: 14px;
+    font-size: 17.5px;
     font-weight: 800;
     letter-spacing: 1px;
     margin-bottom: 10px;
@@ -750,7 +750,7 @@ img {
 .niches-container h2 {
     color: #141b2e;
     font-family: 'Manrope', sans-serif;
-    font-size: 38px;
+    font-size: 47.5px;
     font-weight: 800;
     line-height: 1.25;
     margin: 0 auto;
@@ -761,7 +761,7 @@ img {
 .niches-description {
     color: #606b7d;
     font-family: 'Inter', sans-serif;
-    font-size: 18px;
+    font-size: 22.5px;
     line-height: 1.6;
     margin: 22px 0 24px;
 }
@@ -798,7 +798,7 @@ img {
 
     color: #25334b;
     font-family: 'Manrope', sans-serif;
-    font-size: 14px;
+    font-size: 17.5px;
     font-weight: 700;
     text-decoration: none;
 
@@ -824,11 +824,11 @@ img {
     }
 
     .niches-container h2 {
-        font-size: 31px;
+        font-size: 38.8px;
     }
 
     .niches-description {
-        font-size: 16px;
+        font-size: 20px;
     }
 
     .niches-underline {
@@ -847,17 +847,17 @@ img {
     }
 
     .niches-subtitle {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .niches-container h2 {
-        font-size: 26px;
+        font-size: 32.5px;
         line-height: 1.35;
         letter-spacing: -0.5px;
     }
 
     .niches-description {
-        font-size: 14px;
+        font-size: 17.5px;
         margin: 16px 0 20px;
     }
 
@@ -870,7 +870,7 @@ img {
     }
 
     .niche-pill {
-        font-size: 12px;
+        font-size: 15px;
         padding: 9px 13px;
         min-height: 36px;
     }
@@ -905,14 +905,14 @@ img {
 
 .feature-text h3 {
     color: #17243b;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 800;
     margin: 1px 0 4px;
 }
 
 .feature-text p {
     color: #68758a;
-    font-size: 10px;
+    font-size: 12.5px;
     line-height: 1.6;
     margin: 0;
 }
@@ -945,15 +945,15 @@ img {
     }
 
     .about-content h2 {
-        font-size: 23px;
+        font-size: 28.8px;
     }
 
     .about-description {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .feature-text p {
-        font-size: 11px;
+        font-size: 13.8px;
     }
 
 }
@@ -972,7 +972,7 @@ img {
     }
 
     .about-content h2 {
-        font-size: 21px;
+        font-size: 26.2px;
     }
 
 }
@@ -1002,7 +1002,7 @@ img {
     display: block;
     color: #00aeca;
     font-family: 'Manrope', sans-serif;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 800;
     letter-spacing: 1px;
     margin-bottom: 10px;
@@ -1011,14 +1011,14 @@ img {
 .pricing-heading h2 {
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 27px;
+    font-size: 33.8px;
     font-weight: 800;
     margin: 0 0 8px;
 }
 
 .pricing-heading p {
     color: #718096;
-    font-size: 10px;
+    font-size: 12.5px;
     margin: 0;
 }
 
@@ -1062,7 +1062,7 @@ img {
 
 .package-label {
     color: #009fe8;
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 800;
     margin-bottom: 9px;
 }
@@ -1070,14 +1070,14 @@ img {
 .pricing-card h3 {
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 800;
     margin: 0 0 5px;
 }
 
 .package-subtitle {
     color: #718096;
-    font-size: 9px;
+    font-size: 11.2px;
     margin: 0 0 17px;
 }
 
@@ -1094,13 +1094,13 @@ img {
 .package-price strong {
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 24px;
+    font-size: 30px;
     font-weight: 800;
 }
 
 .package-price span {
     color: #718096;
-    font-size: 8px;
+    font-size: 10px;
 }
 
 
@@ -1116,7 +1116,7 @@ img {
 .package-features li {
     position: relative;
     color: #58677c;
-    font-size: 8px;
+    font-size: 10px;
     line-height: 1.5;
     padding: 7px 0 7px 11px;
     border-bottom: 1px solid #e8edf3;
@@ -1128,7 +1128,7 @@ img {
     left: 0;
     top: 7px;
     color: #00b8d0;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
 }
 
@@ -1141,17 +1141,17 @@ img {
     align-items: center;
     width: 100%;
     min-height: 34px;
-    background: #ffc526;
+    background: #10B77F;
     border-radius: 30px;
-    color: #17243b;
-    font-size: 8px;
+    color: #ffffff;
+    font-size: 10px;
     font-weight: 800;
     text-decoration: none;
     transition: 0.25s ease;
 }
 
 .package-button:hover {
-    background: #00b8d0;
+    background:#10B77F;
     color: #ffffff;
 }
 
@@ -1174,7 +1174,7 @@ img {
     }
 
     .package-features li {
-        font-size: 10px;
+        font-size: 12.5px;
     }
 
 }
@@ -1189,7 +1189,7 @@ img {
     }
 
     .pricing-heading h2 {
-        font-size: 24px;
+        font-size: 30px;
     }
 
     .pricing-grid {
@@ -1202,15 +1202,15 @@ img {
     }
 
     .pricing-card h3 {
-        font-size: 18px;
+        font-size: 22.5px;
     }
 
     .package-price strong {
-        font-size: 27px;
+        font-size: 33.8px;
     }
 
     .package-features li {
-        font-size: 11px;
+        font-size: 13.8px;
         padding: 9px 0 9px 14px;
     }
 
@@ -1220,7 +1220,7 @@ img {
 
     .package-button {
         min-height: 40px;
-        font-size: 10px;
+        font-size: 12.5px;
     }
 
 }
@@ -1277,7 +1277,7 @@ img {
 .custom-services h2 {
     color: #ffffff;
     font-family: 'Manrope', sans-serif;
-    font-size: 25px;
+    font-size: 31.2px;
     font-weight: 800;
     line-height: 1.3;
     margin: 0 0 12px;
@@ -1287,7 +1287,7 @@ img {
     max-width: 600px;
     margin: 0 auto 18px;
     color: #f0f3f8;
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.7;
 }
 
@@ -1299,18 +1299,18 @@ img {
     justify-content: center;
     min-width: 110px;
     padding: 11px 23px;
-    background: #ffc526;
-    color: #17243b;
+    background:#10B77F;
+    color: #ffffff;
     border: none;
     border-radius: 30px;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     text-decoration: none;
     transition: all 0.25s ease;
 }
 
 .custom-services .btn:hover {
-    background: #00b8d0;
+    background: #10B77F;
     color: #ffffff;
     transform: translateY(-2px);
 }
@@ -1337,7 +1337,7 @@ img {
     max-width: 700px;
     color: #ffffff;
     font-family: 'Manrope', sans-serif;
-    font-size: 24px;
+    font-size: 30px;
     font-weight: 800;
     line-height: 1.25;
     margin: 0 auto 12px;
@@ -1346,7 +1346,7 @@ img {
 .bridge-content p {
     max-width: 650px;
     color: #e5eaf2;
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.7;
     margin: 0 auto 30px;
 }
@@ -1387,7 +1387,7 @@ img {
     display: block;
     color: #00b8d0;
     font-family: 'Manrope', sans-serif;
-    font-size: 25px;
+    font-size: 31.2px;
     font-weight: 800;
     line-height: 1.2;
     margin-bottom: 5px;
@@ -1395,7 +1395,7 @@ img {
 
 .stat-card span {
     color: #17243b;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
     letter-spacing: 0.6px;
     text-transform: uppercase;
@@ -1410,19 +1410,19 @@ img {
     }
 
     .custom-services h2 {
-        font-size: 23px;
+        font-size: 28.8px;
     }
 
     .custom-services p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .bridge-content h2 {
-        font-size: 22px;
+        font-size: 27.5px;
     }
 
     .bridge-content p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .stats-grid {
@@ -1435,7 +1435,7 @@ img {
     }
 
     .stat-card strong {
-        font-size: 23px;
+        font-size: 28.8px;
     }
 }
 
@@ -1453,11 +1453,11 @@ img {
     }
 
     .custom-services h2 {
-        font-size: 22px;
+        font-size: 27.5px;
     }
 
     .custom-services p {
-        font-size: 12px;
+        font-size: 15px;
         line-height: 1.7;
     }
 
@@ -1466,12 +1466,12 @@ img {
     }
 
     .bridge-content h2 {
-        font-size: 21px;
+        font-size: 26.2px;
         line-height: 1.35;
     }
 
     .bridge-content p {
-        font-size: 11px;
+        font-size: 13.8px;
         margin-bottom: 23px;
     }
 
@@ -1486,11 +1486,11 @@ img {
     }
 
     .stat-card strong {
-        font-size: 25px;
+        font-size: 31.2px;
     }
 
     .stat-card span {
-        font-size: 10px;
+        font-size: 12.5px;
     }
 }
 
@@ -1525,24 +1525,24 @@ img {
     border-radius: 10px;
     display: grid;
     place-items: center;
-    font-size: 23px;
+    font-size: 28.8px;
     margin-bottom: 17px;
 }
 
 .service-card h3 {
-    font-size: 17px;
+    font-size: 21.2px;
     margin-bottom: 10px;
 }
 
 .service-card p {
     color: var(--text);
-    font-size: 12px;
+    font-size: 15px;
     margin-bottom: 17px;
 }
 
 .service-card a {
     color: var(--blue);
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
 }
 
@@ -1562,19 +1562,19 @@ img {
 }
 
 .press-card h3 {
-    font-size: 18px;
+    font-size: 22.5px;
     margin-bottom: 12px;
 }
 
 .press-card p {
-    font-size: 12px;
+    font-size: 15px;
     color: var(--text);
     margin-bottom: 18px;
 }
 
 .press-card a {
     color: var(--blue);
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
 }
 
@@ -1609,7 +1609,7 @@ img {
     display: block;
     color: #00b8c9;
     font-family: 'Manrope', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     letter-spacing: 0.8px;
     margin-bottom: 10px;
@@ -1618,7 +1618,7 @@ img {
 .why-choose-intro h2 {
     color: #172033;
     font-family: 'Manrope', sans-serif;
-    font-size: 27px;
+    font-size: 33.8px;
     font-weight: 800;
     line-height: 1.15;
     margin: 0 0 17px;
@@ -1627,7 +1627,7 @@ img {
 .why-choose-intro p {
     color: #566579;
     font-family: 'Inter', sans-serif;
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.65;
     margin: 0 0 24px;
 }
@@ -1644,14 +1644,14 @@ img {
 
     padding: 10px 20px;
 
-    background: #ffc526;
-    color: #172033;
+background: #10B77F;
+    color: #ffffff;
 
     border-radius: 5px;
     text-decoration: none;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
 
     box-shadow: 0 3px 7px rgba(0, 0, 0, 0.08);
@@ -1659,7 +1659,7 @@ img {
 }
 
 .why-choose-button:hover {
-    background: #00b8c9;
+    background: #10B77F;
     color: #ffffff;
     transform: translateY(-2px);
 }
@@ -1733,7 +1733,7 @@ img {
 .why-feature-content h3 {
     color: #172033;
     font-family: 'Manrope', sans-serif;
-    font-size: 14px;
+    font-size: 17.5px;
     font-weight: 800;
     line-height: 1.4;
     margin: 2px 0 7px;
@@ -1742,7 +1742,7 @@ img {
 .why-feature-content p {
     color: #566579;
     font-family: 'Inter', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     line-height: 1.65;
     margin: 0;
 }
@@ -1757,7 +1757,7 @@ img {
     }
 
     .why-choose-intro h2 {
-        font-size: 24px;
+        font-size: 30px;
     }
 
     .why-feature-card {
@@ -1785,11 +1785,11 @@ img {
     }
 
     .why-choose-intro h2 {
-        font-size: 27px;
+        font-size: 33.8px;
     }
 
     .why-choose-intro p {
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .why-choose-features {
@@ -1814,11 +1814,11 @@ img {
     }
 
     .why-feature-content h3 {
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .why-feature-content p {
-        font-size: 11px;
+        font-size: 13.8px;
         line-height: 1.7;
     }
 
@@ -1852,7 +1852,7 @@ img {
     display: block;
     color: #00b8c9;
     font-family: 'Manrope', sans-serif;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
     letter-spacing: .7px;
     margin-bottom: 9px;
@@ -1861,7 +1861,7 @@ img {
 .reviews-heading h2 {
     color: #172033;
     font-family: 'Manrope', sans-serif;
-    font-size: 29px;
+    font-size: 36.2px;
     font-weight: 800;
     line-height: 1.3;
     margin: 0 0 9px;
@@ -1870,7 +1870,7 @@ img {
 .reviews-heading > p {
     color: #68758a;
     font-family: 'Inter', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     line-height: 1.7;
     margin: 0 auto 12px;
     max-width: 490px;
@@ -1888,19 +1888,19 @@ img {
 
 .rating-stars {
     color: #ffb900;
-    font-size: 18px;
+    font-size: 22.5px;
     letter-spacing: 1px;
 }
 
 .overall-rating strong {
     color: #172033;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
 }
 
 .rating-caption {
     color: #8993a4;
-    font-size: 10px;
+    font-size: 12.5px;
 }
 
 /* REVIEW GRID */
@@ -1951,7 +1951,7 @@ img {
     justify-content: center;
     color: #ffffff;
     font-family: 'Manrope', sans-serif;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 800;
     border: 2px solid rgba(0, 184, 201, .25);
 }
@@ -1977,7 +1977,7 @@ img {
 .client-details h3 {
     color: #172033;
     font-family: 'Manrope', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     margin: 0 0 4px;
 }
@@ -1993,13 +1993,13 @@ img {
 
 .verified-label {
     color: #00aeca;
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 700;
 }
 
 .card-stars {
     color: #ffb900;
-    font-size: 13px;
+    font-size: 16.2px;
     letter-spacing: 1px;
 }
 
@@ -2012,7 +2012,7 @@ img {
 .client-review-text {
     color: #526176;
     font-family: 'Inter', sans-serif;
-    font-size: 10px;
+    font-size: 12.5px;
     line-height: 1.7;
     margin: 0 0 13px;
     flex-grow: 1;
@@ -2022,7 +2022,7 @@ img {
 
 .client-designation {
     color: #939daf;
-    font-size: 9px;
+    font-size: 11.2px;
     line-height: 1.4;
 }
 
@@ -2044,14 +2044,14 @@ img {
     min-height: 40px;
     padding: 11px 22px;
 
-    background: #292641;
+    background: #10B77F;
     color: #ffffff;
 
     border-radius: 9px;
     text-decoration: none;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
 
     box-shadow: 0 5px 12px rgba(30, 25, 55, .12);
@@ -2060,11 +2060,11 @@ img {
 
 .reviews-button span {
     color: #ffc000;
-    font-size: 14px;
+    font-size: 17.5px;
 }
 
 .reviews-button:hover {
-    background: #00b8c9;
+    background:#10B77F;
     transform: translateY(-3px);
 }
 
@@ -2099,11 +2099,11 @@ img {
     }
 
     .reviews-heading h2 {
-        font-size: 25px;
+        font-size: 31.2px;
     }
 
     .reviews-heading > p {
-        font-size: 11px;
+        font-size: 13.8px;
     }
 
     .reviews-grid {
@@ -2117,11 +2117,11 @@ img {
     }
 
     .client-details h3 {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .client-review-text {
-        font-size: 11px;
+        font-size: 13.8px;
     }
 
     .reviews-button {
@@ -2188,7 +2188,7 @@ img {
 }
 
 .faq-contact-icon span {
-    font-size: 25px;
+    font-size: 31.2px;
     font-weight: 700;
 }
 
@@ -2197,7 +2197,7 @@ img {
 .faq-contact-card h3 {
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 17px;
+    font-size: 21.2px;
     font-weight: 800;
     margin: 0 0 12px;
 }
@@ -2208,7 +2208,7 @@ img {
     max-width: 360px;
     color: #657187;
     font-family: 'Inter', sans-serif;
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.6;
     margin: 0 0 25px;
 }
@@ -2224,14 +2224,14 @@ img {
     align-items: center;
     justify-content: center;
 
-    background: #00b8cc;
+    background: #10B77F;
     color: #ffffff;
 
     border-radius: 30px;
     text-decoration: none;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
 
     box-shadow: 0 4px 9px rgba(0, 184, 204, 0.18);
@@ -2256,11 +2256,11 @@ img {
     }
 
     .faq-contact-card h3 {
-        font-size: 16px;
+        font-size: 20px;
     }
 
     .faq-contact-card p {
-        font-size: 12px;
+        font-size: 15px;
     }
 }
 
@@ -2274,7 +2274,7 @@ img {
 /* FAQ Heading */
 
 .faq-section h2 {
-    font-size: 36px !important;
+    font-size: 45px !important;
     line-height: 1.3;
     margin-bottom: 15px;
     text-align: center;
@@ -2286,7 +2286,7 @@ img {
 }
 
 .faq-section .section-heading span {
-    font-size: 13px;
+    font-size: 16.2px;
 }
 
 /* FAQ Questions */
@@ -2306,7 +2306,7 @@ img {
     width: 100%;
     min-height: 58px;
     padding: 19px 24px !important;
-    font-size: 15px !important;
+    font-size: 18.8px !important;
     line-height: 1.5;
     font-weight: 700;
     color: #17243b;
@@ -2315,7 +2315,7 @@ img {
 
 .faq-answer {
     padding: 0 24px 22px !important;
-    font-size: 14px !important;
+    font-size: 17.5px !important;
     line-height: 1.8 !important;
     color: #657187;
 }
@@ -2347,17 +2347,17 @@ img {
     }
 
     .faq-section h2 {
-        font-size: 29px !important;
+        font-size: 36.2px !important;
     }
 
     .faq-item summary,
     .faq-question {
-        font-size: 14px !important;
+        font-size: 17.5px !important;
         padding: 16px 18px !important;
     }
 
     .faq-answer {
-        font-size: 13px !important;
+        font-size: 16.2px !important;
         padding: 0 18px 18px !important;
     }
 }
@@ -2384,7 +2384,7 @@ img {
     padding: 17px 20px;
     background: #ffffff;
     color: #17243b;
-    font-size: 15px;
+    font-size: 18.8px;
     font-weight: 800;
     cursor: pointer;
     list-style: none;
@@ -2400,7 +2400,7 @@ img {
 .faq-item summary::after {
     content: "›";
     color: #8995a5;
-    font-size: 25px;
+    font-size: 31.2px;
 }
 
 /* HOVER: LIFT + DARK SHADOW ONLY */
@@ -2413,7 +2413,7 @@ img {
 /* OPEN / CLICKED: YELLOW */
 
 .faq-item[open] summary {
-    background: #ffbf00;
+    background:#10B77F;
     color: #ffffff;
 }
 
@@ -2428,7 +2428,7 @@ img {
     background: #ffffff;
     color: #566579;
     padding: 17px 20px 20px;
-    font-size: 14px;
+    font-size: 17.5px;
     line-height: 1.7;
 }
 
@@ -2438,12 +2438,12 @@ img {
     .faq-item summary {
         min-height: 52px;
         padding: 14px 15px;
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .faq-answer {
         padding: 15px;
-        font-size: 12px;
+        font-size: 15px;
     }
 }
 
@@ -2455,17 +2455,17 @@ img {
     }
 
     .faq-section h2 {
-        font-size: 25px !important;
+        font-size: 31.2px !important;
     }
 
     .faq-item summary,
     .faq-question {
-        font-size: 13px !important;
+        font-size: 16.2px !important;
         min-height: 52px;
     }
 
     .faq-answer {
-        font-size: 12px !important;
+        font-size: 15px !important;
     }
 }
 
@@ -2530,7 +2530,7 @@ img {
     gap: 10px;
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 20px;
+    font-size: 25px;
     font-weight: 800;
     text-decoration: none;
     margin-bottom: 20px;
@@ -2544,7 +2544,7 @@ img {
     border-radius: 6px;
     display: grid;
     place-items: center;
-    font-size: 19px;
+    font-size: 23.8px;
 }
 
 /* ABOUT TEXT */
@@ -2552,34 +2552,73 @@ img {
 .footer-about p {
     max-width: 250px;
     color: #344258;
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.75;
     margin: 0 0 18px;
 }
-
-/* SOCIAL ICONS */
 
 .footer-socials {
     display: flex;
     align-items: center;
     gap: 9px;
+    background: transparent;
 }
 
 .footer-socials a {
-    width: 30px;
-    height: 30px;
+    width: 55px;
+    height: 55px;
     border-radius: 50%;
     background: #ffffff;
     border: 1px solid #e6eef0;
     display: grid;
     place-items: center;
-    color: #00aeca;
-    font-size: 13px;
+    color: #10B77F !important;
+    font-size: 27.5px;
     font-weight: 800;
     text-decoration: none;
     transition: .25s ease;
 }
 
+/* Social Icons */
+.footer-socials a i,
+.footer-socials a svg {
+    color: #10B77F !important;
+    fill: #10B77F !important;
+    font-size: 27.5px;
+    width: 22px;
+    height: 22px;
+}
+
+/* Hover Effect */
+.footer-socials a:hover {
+    background: #10B77F;
+    border-color: #10B77F;
+    color: #ffffff !important;
+    transform: translateY(-3px);
+}
+
+.footer-socials a:hover i,
+.footer-socials a:hover svg {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+}
+/* Force icon color */
+.footer-socials a i,
+.footer-socials a svg {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+}
+
+/* Hover effect */
+.footer-socials a:hover {
+    background: #ffffff;
+    border-color: #10B77F;
+    color: #10B77F !important;
+}
+
+.footer-socials a:hover i {
+    color: #10B77F !important;
+}
 .footer-socials a:hover {
     background: #00b8d0;
     color: #ffffff;
@@ -2591,7 +2630,7 @@ img {
 .footer-main h3 {
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 15px;
+    font-size: 18.8px;
     font-weight: 800;
     margin: 3px 0 22px;
 }
@@ -2626,7 +2665,7 @@ img {
 
 .footer-quick-links a {
     color: #344258;
-    font-size: 12px;
+    font-size: 15px;
     text-decoration: none;
     transition: .2s ease;
 }
@@ -2654,7 +2693,7 @@ img {
     color: #00aeca;
     display: grid;
     place-items: center;
-    font-size: 16px;
+    font-size: 20px;
 }
 
 .footer-info div:last-child {
@@ -2665,7 +2704,7 @@ img {
 
 .footer-info span {
     color: #929db0;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 800;
     letter-spacing: .5px;
 }
@@ -2673,7 +2712,7 @@ img {
 .footer-info strong,
 .footer-info a {
     color: #17243b;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 700;
     text-decoration: none;
     overflow-wrap: anywhere;
@@ -2702,7 +2741,7 @@ img {
     border: 1px solid #e2e5eb;
     border-radius: 7px;
     color: #00aeca;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     text-decoration: none;
     transition: .25s ease;
@@ -2736,7 +2775,7 @@ img {
 
 .footer-bottom p {
     color: #526176;
-    font-size: 12px;
+    font-size: 15px;
     margin: 0;
 }
 
@@ -2758,7 +2797,7 @@ img {
     border: 1px solid #e4e5e8;
     border-radius: 4px;
     color: #3566bb;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 900;
 }
 
@@ -2828,7 +2867,7 @@ img {
     display: grid;
     place-items: center;
     border-radius: 50%;
-    font-size: 22px;
+    font-size: 27.5px;
     box-shadow: 0 5px 20px rgba(40,60,220,.3);
 }
 
@@ -2880,11 +2919,11 @@ img {
         width: 90%;
     }
 
-    .hero-left h1 { font-size: 38px; }
+    .hero-left h1 { font-size: 47.5px; }
 
     .hero-description {
         max-width: 100%;
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .hero-right {
@@ -2933,7 +2972,7 @@ img {
 
 @media(max-width:480px) {
 
-    .hero-left h1 { font-size: 33px; }
+    .hero-left h1 { font-size: 41.2px; }
 
     .niche-grid { grid-template-columns: repeat(2,1fr); }
 
@@ -2941,8 +2980,8 @@ img {
 
     .about-features { grid-template-columns: 1fr; }
 
-    .custom-services h2 { font-size: 27px; }
-    .bridge-content h2 { font-size: 26px; }
+    .custom-services h2 { font-size: 33.8px; }
+    .bridge-content h2 { font-size: 32.5px; }
 
     .stats-grid {
         grid-template-columns: 1fr;
@@ -2979,17 +3018,17 @@ img {
 .section-heading .tag,
 .section-heading .tag,
 .tag {
-    font-size: 13px;
+    font-size: 16.2px;
     margin-bottom: 16px;
 }
 
 .section-heading h2 {
-    font-size: clamp(32px, 4vw, 46px);
+    font-size: clamp(40px, 4vw, 57.5px);
     margin-bottom: 17px;
 }
 
 .section-heading p {
-    font-size: 16px;
+    font-size: 20px;
 }
 
 /* Header and navigation */
@@ -3007,7 +3046,7 @@ img {
 }
 
 .logo-text {
-    font-size: 27px;
+    font-size: 33.8px;
 }
 
 .linkify-navigation {
@@ -3016,7 +3055,7 @@ img {
 
 .linkify-navigation > a,
 .nav-dropdown > a {
-    font-size: 15px;
+    font-size: 18.8px;
 }
 
 /* Hero */
@@ -3031,26 +3070,26 @@ img {
 }
 
 .hero-left h1 {
-    font-size: clamp(42px, 4.2vw, 56px);
+    font-size: clamp(52.5px, 4.2vw, 70px);
     margin-bottom: 22px;
 }
 
 .hero-badge {
-    font-size: 11px;
+    font-size: 13.8px;
     padding: 6px 15px;
     margin-bottom: 18px;
 }
 
 .hero-description {
     max-width: 500px;
-    font-size: 15px;
+    font-size: 18.8px;
     line-height: 1.8;
     margin-bottom: 22px;
 }
 
 .hero-button {
     padding: 13px 28px;
-    font-size: 12px;
+    font-size: 15px;
 }
 
 .hero-right {
@@ -3070,7 +3109,7 @@ img {
 
 .dashboard-top {
     height: 27px;
-    font-size: 8px;
+    font-size: 10px;
 }
 
 .dashboard-metrics {
@@ -3082,11 +3121,11 @@ img {
 }
 
 .metric small {
-    font-size: 7px;
+    font-size: 8.8px;
 }
 
 .metric strong {
-    font-size: 15px;
+    font-size: 18.8px;
 }
 
 .chart-area {
@@ -3094,7 +3133,7 @@ img {
 }
 
 .chart-footer {
-    font-size: 7px;
+    font-size: 8.8px;
 }
 
 .order-card {
@@ -3106,15 +3145,15 @@ img {
 .order-icon {
     width: 30px;
     height: 36px;
-    font-size: 18px;
+    font-size: 22.5px;
 }
 
 .order-card small {
-    font-size: 9px;
+    font-size: 11.2px;
 }
 
 .order-card strong {
-    font-size: 12px;
+    font-size: 15px;
 }
 
 .new-orders {
@@ -3135,7 +3174,7 @@ img {
 }
 
 .trusted-container h4 {
-    font-size: 11px;
+    font-size: 13.8px;
     margin-bottom: 24px;
 }
 
@@ -3144,30 +3183,30 @@ img {
 }
 
 .trusted-logo {
-    font-size: 9px;
+    font-size: 11.2px;
 }
 
 .logo-ri {
-    font-size: 18px;
+    font-size: 22.5px;
 }
 
 .logo-gigwise {
-    font-size: 25px;
+    font-size: 31.2px;
 }
 
 .logo-az {
-    font-size: 14px;
+    font-size: 17.5px;
 }
 
 .logo-radar {
-    font-size: 15px;
+    font-size: 18.8px;
 }
 
 .trusted-arrow {
     width: 24px;
     height: 24px;
     min-width: 24px;
-    font-size: 20px;
+    font-size: 25px;
 }
 
 /* About */
@@ -3196,25 +3235,25 @@ img {
 }
 
 .experience-badge strong {
-    font-size: 21px;
+    font-size: 26.2px;
 }
 
 .experience-badge span {
-    font-size: 10px;
+    font-size: 12.5px;
 }
 
 .about-subtitle {
-    font-size: 12px;
+    font-size: 15px;
     margin-bottom: 13px;
 }
 
 .about-content h2 {
-    font-size: 34px;
+    font-size: 42.5px;
     margin-bottom: 17px;
 }
 
 .about-description {
-    font-size: 14px;
+    font-size: 17.5px;
     line-height: 1.85;
     margin-bottom: 23px;
 }
@@ -3236,12 +3275,12 @@ img {
 }
 
 .feature-text h3 {
-    font-size: 14px;
+    font-size: 17.5px;
     margin-bottom: 6px;
 }
 
 .feature-text p {
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.7;
 }
 
@@ -3255,16 +3294,16 @@ img {
 }
 
 .niches-subtitle {
-    font-size: 16px;
+    font-size: 20px;
     margin-bottom: 14px;
 }
 
 .niches-container h2 {
-    font-size: clamp(36px, 4vw, 48px);
+    font-size: clamp(45px, 4vw, 60px);
 }
 
 .niches-description {
-    font-size: 20px;
+    font-size: 25px;
     margin: 25px 0 28px;
 }
 
@@ -3281,7 +3320,7 @@ img {
 .niche-pill {
     min-height: 46px;
     padding: 12px 22px;
-    font-size: 15px;
+    font-size: 18.8px;
 }
 
 /* Guest post pricing */
@@ -3298,17 +3337,17 @@ img {
 }
 
 .pricing-heading span {
-    font-size: 11px;
+    font-size: 13.8px;
     margin-bottom: 13px;
 }
 
 .pricing-heading h2 {
-    font-size: 36px;
+    font-size: 45px;
     margin-bottom: 11px;
 }
 
 .pricing-heading p {
-    font-size: 14px;
+    font-size: 17.5px;
 }
 
 .pricing-grid {
@@ -3321,17 +3360,17 @@ img {
 }
 
 .package-label {
-    font-size: 10px;
+    font-size: 12.5px;
     margin-bottom: 12px;
 }
 
 .pricing-card h3 {
-    font-size: 21px;
+    font-size: 26.2px;
     margin-bottom: 7px;
 }
 
 .package-subtitle {
-    font-size: 11px;
+    font-size: 13.8px;
     margin-bottom: 21px;
 }
 
@@ -3341,11 +3380,11 @@ img {
 }
 
 .package-price strong {
-    font-size: 31px;
+    font-size: 38.8px;
 }
 
 .package-price span {
-    font-size: 10px;
+    font-size: 12.5px;
 }
 
 .package-features {
@@ -3365,7 +3404,7 @@ img {
     overflow-x: auto;
     padding: 10px 5px 18px;
     scrollbar-width: thin;
-    scrollbar-color: #00b8d0 transparent;
+    scrollbar-color: #10B77F transparent;
 }
 
 .niche-pill {
@@ -3384,19 +3423,19 @@ img {
 }
 
 .package-features li {
-    font-size: 10px;
+    font-size: 12.5px;
     line-height: 1.6;
     padding: 10px 0 10px 14px;
 }
 
 .package-features li::before {
     top: 10px;
-    font-size: 12px;
+    font-size: 15px;
 }
 
 .package-button {
     min-height: 42px;
-    font-size: 10px;
+    font-size: 12.5px;
 }
 
 /* Custom services and stats */
@@ -3410,7 +3449,7 @@ img {
 
 .custom-services h2,
 .bridge-content h2 {
-    font-size: 38px;
+    font-size: 47.5px;
 }
 .brand-background {
     background-image: url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=90");
@@ -3421,7 +3460,7 @@ img {
 }
 .custom-services p,
 .bridge-content > p {
-    font-size: 15px;
+    font-size: 18.8px;
     line-height: 1.8;
 }
 
@@ -3430,11 +3469,11 @@ img {
 }
 
 .stat-card strong {
-    font-size: 34px;
+    font-size: 42.5px;
 }
 
 .stat-card span {
-    font-size: 11px;
+    font-size: 13.8px;
 }
 
 /* =========================================
@@ -3462,7 +3501,7 @@ img {
 .services-heading span {
     display: block;
     color: #00b8c9;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     letter-spacing: 1px;
     margin-bottom: 9px;
@@ -3471,7 +3510,7 @@ img {
 .services-heading h2 {
     color: #172033;
     font-family: 'Manrope', sans-serif;
-    font-size: 26px;
+    font-size: 32.5px;
     font-weight: 800;
     line-height: 1.3;
     margin: 0;
@@ -3480,7 +3519,7 @@ img {
 .services-underline {
     width: 54px;
     height: 3px;
-    background: #ffc629;
+    background: #10B77F;
     margin: 15px auto 0;
     border-radius: 5px;
 }
@@ -3541,7 +3580,7 @@ img {
 .service-card h3 {
     color: #172033;
     font-family: 'Manrope', sans-serif;
-    font-size: 14px;
+    font-size: 17.5px;
     font-weight: 800;
     line-height: 1.4;
     margin: 0 0 12px;
@@ -3550,7 +3589,7 @@ img {
 .service-card p {
     color: #687387;
     font-family: 'Inter', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 400;
     line-height: 1.65;
     margin: 0;
@@ -3570,7 +3609,7 @@ img {
     }
 
     .services-heading h2 {
-        font-size: 24px;
+        font-size: 30px;
     }
 
     .service-card {
@@ -3591,7 +3630,7 @@ img {
     }
 
     .services-heading h2 {
-        font-size: 22px;
+        font-size: 27.5px;
     }
 
     .services-grid {
@@ -3605,11 +3644,11 @@ img {
     }
 
     .service-card h3 {
-        font-size: 15px;
+        font-size: 18.8px;
     }
 
     .service-card p {
-        font-size: 12px;
+        font-size: 15px;
     }
 }
 
@@ -3647,7 +3686,7 @@ img {
 .press-release-subtitle {
     display: block;
     color: #00b8ce;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 800;
     letter-spacing: .5px;
     margin-bottom: 10px;
@@ -3656,7 +3695,7 @@ img {
 .press-release-content > h2 {
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 36px;
+    font-size: 45px;
     font-weight: 800;
     margin: 0 0 30px;
 }
@@ -3707,7 +3746,7 @@ img {
 .press-release-text h3 {
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 17px;
+    font-size: 21.2px;
     font-weight: 800;
     margin: 1px 0 7px;
 }
@@ -3716,7 +3755,7 @@ img {
     max-width: 510px;
     color: #657187;
     font-family: 'Inter', sans-serif;
-    font-size: 14px;
+    font-size: 17.5px;
     line-height: 1.5;
     margin: 0;
 }
@@ -3764,7 +3803,7 @@ img {
     }
 
     .press-release-text p {
-        font-size: 12px;
+        font-size: 15px;
     }
 }
 
@@ -3781,15 +3820,15 @@ img {
     }
 
     .press-release-content > h2 {
-        font-size: 30px;
+        font-size: 37.5px;
     }
 
     .press-release-text h3 {
-        font-size: 15px;
+        font-size: 18.8px;
     }
 
     .press-release-text p {
-        font-size: 12px;
+        font-size: 15px;
         line-height: 1.7;
     }
 
@@ -3817,12 +3856,12 @@ img {
 }
 
 .stars {
-    font-size: 17px;
+    font-size: 21.2px;
     margin-bottom: 18px;
 }
 
 .review-card > p {
-    font-size: 14px;
+    font-size: 17.5px;
     line-height: 1.8;
     margin-bottom: 25px;
 }
@@ -3833,11 +3872,11 @@ img {
 }
 
 .reviewer h4 {
-    font-size: 15px;
+    font-size: 18.8px;
 }
 
 .reviewer small {
-    font-size: 12px;
+    font-size: 15px;
 }
 
 /* FAQ */
@@ -3852,16 +3891,16 @@ img {
 
 .faq-question {
     padding: 21px 25px;
-    font-size: 15px;
+    font-size: 18.8px;
 }
 
 .faq-question span {
-    font-size: 23px;
+    font-size: 28.8px;
 }
 
 .faq-answer {
     padding: 0 25px 22px;
-    font-size: 14px;
+    font-size: 17.5px;
     line-height: 1.8;
 }
 
@@ -3870,11 +3909,11 @@ img {
 }
 
 .faq-bottom h3 {
-    font-size: 24px;
+    font-size: 30px;
 }
 
 .faq-bottom p {
-    font-size: 15px;
+    font-size: 18.8px;
 }
 
 /* Contact */
@@ -3883,12 +3922,12 @@ img {
 }
 
 .contact-section h2 {
-    font-size: 42px;
+    font-size: 52.5px;
     margin-bottom: 16px;
 }
 
 .contact-section p {
-    font-size: 15px;
+    font-size: 18.8px;
     margin-bottom: 27px;
 }
 
@@ -3903,18 +3942,18 @@ img {
 }
 
 .footer-logo {
-    font-size: 32px;
+    font-size: 40px;
     margin-bottom: 20px;
 }
 
 .footer p,
 .footer li a {
-    font-size: 14px;
+    font-size: 17.5px;
     line-height: 1.8;
 }
 
 .footer h3 {
-    font-size: 17px;
+    font-size: 21.2px;
     margin-bottom: 20px;
 }
 
@@ -3924,7 +3963,7 @@ img {
 
 .footer-bottom {
     padding-top: 25px;
-    font-size: 13px;
+    font-size: 16.2px;
 }
 
 /* Larger screens */
@@ -3959,7 +3998,7 @@ img {
 
     .linkify-navigation > a,
     .nav-dropdown > a {
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .hero-container {
@@ -3968,7 +4007,7 @@ img {
     }
 
     .hero-left h1 {
-        font-size: 42px;
+        font-size: 52.5px;
     }
 
     .about-container {
@@ -4000,7 +4039,7 @@ img {
     }
 
     .hero-left h1 {
-        font-size: 39px;
+        font-size: 48.8px;
     }
 
     .hero-right {
@@ -4012,7 +4051,7 @@ img {
     }
 
     .about-content h2 {
-        font-size: 29px;
+        font-size: 36.2px;
     }
 
     .niches-section {
@@ -4020,11 +4059,11 @@ img {
     }
 
     .niches-container h2 {
-        font-size: 30px;
+        font-size: 37.5px;
     }
 
     .niches-description {
-        font-size: 16px;
+        font-size: 20px;
     }
 
     .pricing-section {
@@ -4032,7 +4071,7 @@ img {
     }
 
     .pricing-heading h2 {
-        font-size: 30px;
+        font-size: 37.5px;
     }
 
     .pricing-grid {
@@ -4044,11 +4083,11 @@ img {
     }
 
     .why-content h2 {
-        font-size: 32px;
+        font-size: 40px;
     }
 
     .contact-section h2 {
-        font-size: 32px;
+        font-size: 40px;
     }
 
     .footer {
@@ -4067,11 +4106,11 @@ img {
     }
 
     .section-heading h2 {
-        font-size: 29px;
+        font-size: 36.2px;
     }
 
     .hero-left h1 {
-        font-size: 34px;
+        font-size: 42.5px;
     }
 
     .hero-right {
@@ -4097,15 +4136,15 @@ img {
     }
 
     .about-content h2 {
-        font-size: 25px;
+        font-size: 31.2px;
     }
 
     .niches-container h2 {
-        font-size: 26px;
+        font-size: 32.5px;
     }
 
     .niche-pill {
-        font-size: 12px;
+        font-size: 15px;
         padding: 9px 13px;
     }
 
@@ -4118,20 +4157,20 @@ img {
     }
 
     .package-features li {
-        font-size: 11px;
+        font-size: 13.8px;
     }
 
     .custom-services h2,
     .bridge-content h2 {
-        font-size: 27px;
+        font-size: 33.8px;
     }
 
     .why-content h2 {
-        font-size: 28px;
+        font-size: 35px;
     }
 
     .contact-section h2 {
-        font-size: 28px;
+        font-size: 35px;
     }
 }
 
@@ -4204,7 +4243,7 @@ a {
 
 .logo-text {
     font-family: Manrope, sans-serif;
-    font-size: 23px;
+    font-size: 28.8px;
     font-weight: 800;
     margin-right:5rem ;
     letter-spacing: -1px;
@@ -4249,7 +4288,7 @@ a {
     align-items: center;
     gap: 10px;
     font-family: Manrope, sans-serif;
-    font-size: 17px;
+    font-size: 21.2px;
     font-weight: 800;
     color: #202b40;
     margin-right: 5rem;
@@ -4257,7 +4296,7 @@ a {
 
 .logo-symbol {
     color: #ed1c24;
-    font-size: 27px;
+    font-size: 33.8px;
     font-weight: 900;
     font-style: italic;
 }
@@ -4277,7 +4316,7 @@ a {
     text-decoration: none;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 700;
 
     transition: all .25s ease;
@@ -4325,7 +4364,7 @@ a {
 .premium-dropdown-menu a {
     padding: 11px 10px;
     color: #17243b;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     text-decoration: none;
     border-radius: 5px;
@@ -4343,7 +4382,7 @@ a {
     border: none;
     background: transparent;
     color: #17243b;
-    font-size: 25px;
+    font-size: 31.2px;
     cursor: pointer;
 }
 
@@ -4361,7 +4400,7 @@ a {
 
     .premium-navigation > a,
     .premium-dropdown > a {
-        font-size: 11px;
+        font-size: 13.8px;
     }
 
 }
@@ -4409,7 +4448,7 @@ a {
     border: 1px solid rgba(255, 255, 255, .4);
     border-radius: 30px;
 
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
     letter-spacing: .5px;
 
@@ -4422,7 +4461,7 @@ a {
     color: #ffffff;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 42px;
+    font-size: 52.5px;
     font-weight: 900;
 
     line-height: 1.13;
@@ -4446,7 +4485,7 @@ a {
 
     color: #ffffff;
 
-    font-size: 14px;
+    font-size: 17.5px;
     font-weight: 600;
     line-height: 1.65;
 }
@@ -4482,7 +4521,7 @@ a {
     border: 1px solid rgba(255, 255, 255, .4);
     border-radius: 6px;
 
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
 
     transition: all .25s ease;
@@ -4495,7 +4534,7 @@ a {
 }
 
 .badge-icon {
-    font-size: 15px;
+    font-size: 18.8px;
     font-weight: 800;
 }
 
@@ -4582,14 +4621,14 @@ a {
     color: #00b8d0;
 
     border-radius: 50%;
-    font-size: 19px;
+    font-size: 23.8px;
 }
 
 .publishers-header h2 {
     color: #17243b;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 15px;
+    font-size: 18.8px;
     font-weight: 800;
 
     margin-bottom: 3px;
@@ -4597,7 +4636,7 @@ a {
 
 .publishers-header p {
     color: #8b96a7;
-    font-size: 10px;
+    font-size: 12.5px;
 }
 
 
@@ -4648,7 +4687,7 @@ a {
     place-items: center;
 
     color: #657187;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 700;
 }
 
@@ -4663,7 +4702,7 @@ a {
     background: #00b85a;
     color: #ffffff;
 
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 900;
 
     display: flex;
@@ -4690,7 +4729,7 @@ a {
     color: #17243b;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 800;
 
     margin-bottom: 6px;
@@ -4722,7 +4761,7 @@ a {
     background: #f1f4f8;
     color: #526176;
 
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 700;
 }
 
@@ -4745,7 +4784,7 @@ a {
     color: #00aeca;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 15px;
+    font-size: 18.8px;
     font-weight: 900;
 
     text-align: right;
@@ -4753,7 +4792,7 @@ a {
 
 .publisher-price del {
     color: #a5a5a5;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 500;
 }
 
@@ -4776,7 +4815,7 @@ a {
     border-radius: 5px;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 900;
 
     transition: all .25s ease;
@@ -4811,7 +4850,7 @@ a {
 
 .premium-contact-content > span {
     color: #00b8d0;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 800;
     letter-spacing: 1px;
 }
@@ -4820,7 +4859,7 @@ a {
     color: #17243b;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 30px;
+    font-size: 37.5px;
     font-weight: 900;
 
     margin: 12px 0;
@@ -4828,7 +4867,7 @@ a {
 
 .premium-contact-content p {
     color: #657187;
-    font-size: 14px;
+    font-size: 17.5px;
     line-height: 1.7;
 
     margin-bottom: 22px;
@@ -4846,7 +4885,7 @@ a {
 
     border-radius: 7px;
 
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 900;
 
     transition: .25s ease;
@@ -4884,7 +4923,7 @@ a {
 
 .premium-footer-content > p {
     color: #c2ccda;
-    font-size: 12px;
+    font-size: 15px;
 }
 
 .premium-copyright {
@@ -4910,11 +4949,11 @@ a {
 
     .premium-navigation > a,
     .premium-dropdown > a {
-        font-size: 11px;
+        font-size: 13.8px;
     }
 
     .premium-hero h1 {
-        font-size: 36px;
+        font-size: 45px;
     }
 
     .publishers-card {
@@ -4937,7 +4976,7 @@ a {
     }
 
     .premium-logo {
-        font-size: 19px;
+        font-size: 23.8px;
     }
 
     .premium-mobile-menu {
@@ -4969,7 +5008,7 @@ a {
 
     .premium-navigation > a,
     .premium-dropdown > a {
-        font-size: 14px;
+        font-size: 17.5px;
     }
 
     .premium-dropdown-menu {
@@ -4987,12 +5026,12 @@ a {
     }
 
     .premium-hero h1 {
-        font-size: 30px;
+        font-size: 37.5px;
         letter-spacing: -.7px;
     }
 
     .premium-hero-content > p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .premium-trust-badges {
@@ -5001,7 +5040,7 @@ a {
     }
 
     .premium-badge {
-        font-size: 8px;
+        font-size: 10px;
         padding: 6px 9px;
     }
 
@@ -5027,18 +5066,18 @@ a {
     .publisher-country {
         width: 32px;
         height: 30px;
-        font-size: 9px;
+        font-size: 11.2px;
     }
 
     .publisher-fiverr {
         width: 29px;
         height: 29px;
         min-width: 29px;
-        font-size: 7px;
+        font-size: 8.8px;
     }
 
     .publisher-details > a {
-        font-size: 10px;
+        font-size: 12.5px;
     }
 
     .publisher-metrics {
@@ -5046,18 +5085,18 @@ a {
     }
 
     .publisher-metrics span {
-        font-size: 8px;
+        font-size: 10px;
         padding: 2px 4px;
     }
 
     .publisher-price {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .publisher-buy-btn {
         min-height: 26px;
         padding: 6px 5px;
-        font-size: 8px;
+        font-size: 10px;
     }
 
 
@@ -5068,7 +5107,7 @@ a {
     }
 
     .premium-contact-content h2 {
-        font-size: 24px;
+        font-size: 30px;
     }
 
 }
@@ -5081,15 +5120,15 @@ a {
 @media (max-width: 380px) {
 
     .premium-hero h1 {
-        font-size: 26px;
+        font-size: 32.5px;
     }
 
     .premium-label {
-        font-size: 8px;
+        font-size: 10px;
     }
 
     .premium-badge {
-        font-size: 7px;
+        font-size: 8.8px;
     }
 
     .publisher-row {
@@ -5101,23 +5140,23 @@ a {
     .publisher-country {
         width: 27px;
         height: 27px;
-        font-size: 8px;
+        font-size: 10px;
     }
 
     .publisher-details > a {
-        font-size: 9px;
+        font-size: 11.2px;
     }
 
     .publisher-metrics span {
-        font-size: 7px;
+        font-size: 8.8px;
     }
 
     .publisher-price {
-        font-size: 11px;
+        font-size: 13.8px;
     }
 
     .publisher-buy-btn {
-        font-size: 7px;
+        font-size: 8.8px;
     }
 
 }
@@ -5179,7 +5218,7 @@ a {
 .premium-guarantee-card h2 {
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 19px;
+    font-size: 23.8px;
     font-weight: 800;
     margin-bottom: 9px;
 }
@@ -5187,7 +5226,7 @@ a {
 .premium-guarantee-card p {
     max-width: 490px;
     color: #657187;
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.7;
 }
 
@@ -5209,7 +5248,7 @@ a {
 
 .premium-faq-heading > span {
     color: #00b8d0;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 900;
     letter-spacing: .8px;
 }
@@ -5217,7 +5256,7 @@ a {
 .premium-faq-heading h2 {
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 27px;
+    font-size: 33.8px;
     font-weight: 900;
     margin-top: 7px;
 }
@@ -5272,7 +5311,7 @@ a {
 
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 800;
 
     text-align: left;
@@ -5294,7 +5333,7 @@ a {
 
 .faq-arrow {
     color: #8b96a7;
-    font-size: 23px;
+    font-size: 28.8px;
     line-height: 1;
     transition: transform .25s ease;
 }
@@ -5318,7 +5357,7 @@ a {
     padding: 0 17px;
 
     color: #657187;
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.75;
 
     transition: padding .3s ease;
@@ -5410,7 +5449,7 @@ a {
 
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 900;
 
     margin-bottom: 22px;
@@ -5438,7 +5477,7 @@ a {
 
     color: #17243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 23px;
+    font-size: 28.8px;
     font-weight: 900;
 
     margin-bottom: 20px;
@@ -5455,7 +5494,7 @@ a {
     color: #ffffff;
 
     border-radius: 7px;
-    font-size: 22px;
+    font-size: 27.5px;
 }
 
 
@@ -5464,7 +5503,7 @@ a {
 .premium-footer-about > p {
     max-width: 270px;
     color: #526176;
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.8;
 }
 
@@ -5491,7 +5530,7 @@ a {
     border: 1px solid #f0e8dc;
     border-radius: 50%;
 
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 900;
 
     transition: .25s ease;
@@ -5508,7 +5547,7 @@ a {
 
 .premium-footer-column > a:not(.premium-footer-logo) {
     color: #526176;
-    font-size: 13px;
+    font-size: 16.2px;
     margin-bottom: 13px;
     transition: .2s ease;
 }
@@ -5543,7 +5582,7 @@ a {
     color: #00aeca;
 
     border-radius: 50%;
-    font-size: 13px;
+    font-size: 16.2px;
 }
 
 .footer-contact-item div {
@@ -5554,7 +5593,7 @@ a {
 
 .footer-contact-item small {
     color: #929bab;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
     letter-spacing: .5px;
 }
@@ -5562,7 +5601,7 @@ a {
 .footer-contact-item strong,
 .footer-contact-item a {
     color: #17243b;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 700;
     overflow-wrap: anywhere;
     transition: .2s ease;
@@ -5590,7 +5629,7 @@ a {
 
 .premium-footer-bottom p {
     color: #657187;
-    font-size: 12px;
+    font-size: 15px;
 }
 
 .premium-footer-bottom-links {
@@ -5600,7 +5639,7 @@ a {
 
 .premium-footer-bottom-links a {
     color: #657187;
-    font-size: 12px;
+    font-size: 15px;
     transition: .2s ease;
 }
 
@@ -5642,11 +5681,11 @@ a {
     }
 
     .premium-guarantee-card h2 {
-        font-size: 17px;
+        font-size: 21.2px;
     }
 
     .premium-guarantee-card p {
-        font-size: 11px;
+        font-size: 13.8px;
     }
 
     .premium-faq-section {
@@ -5654,17 +5693,17 @@ a {
     }
 
     .premium-faq-heading h2 {
-        font-size: 23px;
+        font-size: 28.8px;
     }
 
     .premium-faq-question {
-        font-size: 12px;
+        font-size: 15px;
         min-height: 48px;
         padding: 12px;
     }
 
     .premium-faq-answer p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .premium-main-footer {
@@ -5758,7 +5797,7 @@ a {
     color: #202b40;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 19px;
+    font-size: 23.8px;
     font-weight: 900;
     white-space: nowrap;
 }
@@ -5784,7 +5823,7 @@ a {
     color: #344054;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 18px;
+    font-size: 22.5px;
     font-weight: 700;
 
     white-space: nowrap;
@@ -5834,7 +5873,7 @@ a {
 .seo-dropdown-menu a {
     padding: 10px;
     color: #344054;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     border-radius: 5px;
     transition: .2s ease;
@@ -5853,7 +5892,7 @@ a {
     background: none;
     border: none;
     color: #17243b;
-    font-size: 25px;
+    font-size: 31.2px;
     cursor: pointer;
 }
 
@@ -5904,7 +5943,7 @@ a {
     color: #ffbf00;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 900;
 
     letter-spacing: .8px;
@@ -5916,7 +5955,7 @@ a {
     color: #ffffff;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 34px;
+    font-size: 42.5px;
     font-weight: 900;
 
     line-height: 1.13;
@@ -5934,7 +5973,7 @@ a {
 
     color: #d5d5e0;
 
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 500;
     line-height: 1.8;
 
@@ -5958,7 +5997,7 @@ a {
     color: #ffffff;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 900;
 
     border-radius: 2px;
@@ -5995,7 +6034,7 @@ a {
     color: #ffbf00;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 17px;
+    font-size: 21.2px;
     font-weight: 900;
 
     text-align: center;
@@ -6024,7 +6063,7 @@ a {
     color: #17243b;
 
     font-family: 'Inter', sans-serif;
-    font-size: 12px;
+    font-size: 15px;
 
     transition: all .25s ease;
 }
@@ -6069,7 +6108,7 @@ a {
     border-radius: 6px;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 900;
 
     cursor: pointer;
@@ -6122,7 +6161,7 @@ a {
 
     .seo-navigation > a,
     .seo-dropdown-toggle {
-        font-size: 10px;
+        font-size: 12.5px;
     }
 
     .seo-hero-container {
@@ -6131,7 +6170,7 @@ a {
     }
 
     .seo-hero-content h1 {
-        font-size: 30px;
+        font-size: 37.5px;
     }
 
 }
@@ -6148,7 +6187,7 @@ a {
     }
 
     .seo-logo {
-        font-size: 18px;
+        font-size: 22.5px;
     }
 
     .seo-mobile-menu {
@@ -6180,7 +6219,7 @@ a {
 
     .seo-navigation > a,
     .seo-dropdown-toggle {
-        font-size: 14px;
+        font-size: 17.5px;
     }
 
     .seo-dropdown-menu {
@@ -6208,11 +6247,11 @@ a {
     }
 
     .seo-hero-content h1 {
-        font-size: 29px;
+        font-size: 36.2px;
     }
 
     .seo-hero-content p {
-        font-size: 13px;
+        font-size: 16.2px;
         margin-left: auto;
         margin-right: auto;
     }
@@ -6236,11 +6275,11 @@ a {
 @media (max-width: 380px) {
 
     .seo-hero-content h1 {
-        font-size: 25px;
+        font-size: 31.2px;
     }
 
     .seo-hero-content p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .seo-form-card {
@@ -6325,7 +6364,7 @@ a {
     padding: 11px 10px;
 
     color: #344054;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
 
     border-radius: 5px;
@@ -6356,19 +6395,19 @@ a {
 }
 
 .seo-process-heading > span {
-    font-size: 14px;
+    font-size: 17.5px;
     margin-bottom: 13px;
 }
 
 .seo-process-heading h2 {
-    font-size: 34px;
+    font-size: 42.5px;
     line-height: 1.4;
     margin-bottom: 16px;
 }
 
 .seo-process-heading > p {
     max-width: 650px;
-    font-size: 15px;
+    font-size: 18.8px;
     line-height: 1.9;
 }
 
@@ -6389,7 +6428,7 @@ a {
 /* INTRO TEXT */
 
 .seo-process-intro {
-    font-size: 15px;
+    font-size: 18.8px;
     line-height: 1.9;
     margin-bottom: 25px;
 }
@@ -6402,7 +6441,7 @@ a {
 }
 
 .seo-process-list h3 {
-    font-size: 15px;
+    font-size: 18.8px;
     margin-bottom: 20px;
 }
 
@@ -6421,7 +6460,7 @@ a {
 }
 
 .seo-process-item p {
-    font-size: 14px;
+    font-size: 17.5px;
     line-height: 1.8;
 }
 
@@ -6434,7 +6473,7 @@ a {
     }
 
     .seo-process-heading h2 {
-        font-size: 29px;
+        font-size: 36.2px;
     }
 
     .seo-process-card {
@@ -6456,11 +6495,11 @@ a {
     }
 
     .seo-process-heading h2 {
-        font-size: 24px;
+        font-size: 30px;
     }
 
     .seo-process-heading > p {
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .seo-process-card {
@@ -6468,7 +6507,7 @@ a {
     }
 
     .seo-process-intro {
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .seo-process-list {
@@ -6476,7 +6515,7 @@ a {
     }
 
     .seo-process-list h3 {
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .seo-process-item {
@@ -6485,7 +6524,7 @@ a {
     }
 
     .seo-process-item p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
 }
@@ -6514,7 +6553,7 @@ a {
     color: #00b8d0;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 900;
     letter-spacing: 1px;
 
@@ -6525,7 +6564,7 @@ a {
     color: #17243b;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 27px;
+    font-size: 33.8px;
     font-weight: 900;
     line-height: 1.4;
 
@@ -6538,7 +6577,7 @@ a {
 
     color: #657187;
     font-family: 'Inter', sans-serif;
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.8;
 }
 
@@ -6585,7 +6624,7 @@ a {
     color: #657187;
 
     font-family: 'Inter', sans-serif;
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.8;
 
     margin-bottom: 19px;
@@ -6614,7 +6653,7 @@ a {
     color: #17243b;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 900;
 
     margin-bottom: 16px;
@@ -6675,7 +6714,7 @@ a {
     color: #657187;
 
     font-family: 'Inter', sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.7;
 }
 
@@ -6695,7 +6734,7 @@ a {
     }
 
     .seo-process-heading h2 {
-        font-size: 24px;
+        font-size: 30px;
     }
 
     .seo-process-card {
@@ -6720,11 +6759,11 @@ a {
     }
 
     .seo-process-heading h2 {
-        font-size: 21px;
+        font-size: 26.2px;
     }
 
     .seo-process-heading > p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .seo-process-card {
@@ -6732,7 +6771,7 @@ a {
     }
 
     .seo-process-intro {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .seo-process-list {
@@ -6740,7 +6779,7 @@ a {
     }
 
     .seo-process-list h3 {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .seo-process-item {
@@ -6749,7 +6788,7 @@ a {
     }
 
     .seo-process-item p {
-        font-size: 11px;
+        font-size: 13.8px;
     }
 
 }
@@ -6783,7 +6822,7 @@ a {
     color: #00b8d0;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 900;
     letter-spacing: 1px;
 
@@ -6794,7 +6833,7 @@ a {
     color: #17243b;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 32px;
+    font-size: 40px;
     font-weight: 900;
     line-height: 1.35;
 
@@ -6806,7 +6845,7 @@ a {
     margin: auto;
 
     color: #657187;
-    font-size: 14px;
+    font-size: 17.5px;
     line-height: 1.8;
 }
 
@@ -6850,7 +6889,7 @@ a {
     color: #17243b;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 700;
 
     white-space: nowrap;
@@ -6951,7 +6990,7 @@ a {
     color: #17243b;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 900;
 
     margin-bottom: 12px;
@@ -6964,7 +7003,7 @@ a {
     color: #657187;
 
     font-family: 'Inter', sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.75;
 }
 
@@ -6984,7 +7023,7 @@ a {
     }
 
     .seo-services-heading h2 {
-        font-size: 28px;
+        font-size: 35px;
     }
 
 }
@@ -7001,11 +7040,11 @@ a {
     }
 
     .seo-services-heading h2 {
-        font-size: 24px;
+        font-size: 30px;
     }
 
     .seo-services-heading p {
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .seo-niche-buttons {
@@ -7016,7 +7055,7 @@ a {
     .seo-niche-buttons span {
         min-height: 35px;
         padding: 8px 13px;
-        font-size: 11px;
+        font-size: 13.8px;
     }
 
     .seo-service-grid {
@@ -7030,11 +7069,11 @@ a {
     }
 
     .seo-service-card h3 {
-        font-size: 16px;
+        font-size: 20px;
     }
 
     .seo-service-card p {
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
 }
@@ -7068,7 +7107,7 @@ a {
     color: #00b8d0;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 900;
     letter-spacing: 1px;
 
@@ -7079,7 +7118,7 @@ a {
     color: #17243b;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 32px;
+    font-size: 40px;
     font-weight: 900;
     line-height: 1.35;
 
@@ -7091,7 +7130,7 @@ a {
     margin: auto;
 
     color: #657187;
-    font-size: 14px;
+    font-size: 17.5px;
     line-height: 1.8;
 }
 
@@ -7183,7 +7222,7 @@ a {
     color: #ffffff;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 900;
     letter-spacing: .4px;
 }
@@ -7209,7 +7248,7 @@ a {
     color: #17243b;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 21px;
+    font-size: 26.2px;
     font-weight: 900;
 
     margin-bottom: 12px;
@@ -7223,7 +7262,7 @@ a {
     color: #7c8798;
 
     font-family: 'Inter', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     line-height: 1.6;
 
     margin-bottom: 13px;
@@ -7236,7 +7275,7 @@ a {
     color: #00b8d0;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 43px;
+    font-size: 53.8px;
     font-weight: 900;
 
     line-height: 1;
@@ -7244,7 +7283,7 @@ a {
 }
 
 .seo-plan-price .currency {
-    font-size: 22px;
+    font-size: 27.5px;
     vertical-align: top;
     margin-right: 2px;
 }
@@ -7253,7 +7292,7 @@ a {
     color: #929bab;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 900;
 }
 
@@ -7296,7 +7335,7 @@ a {
 
     color: #ffbf00;
 
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 900;
 
     line-height: 1;
@@ -7306,7 +7345,7 @@ a {
     color: #526176;
 
     font-family: 'Inter', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     line-height: 1.5;
 }
 
@@ -7332,7 +7371,7 @@ a {
     border-radius: 7px;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 900;
 
     transition: all .25s ease;
@@ -7374,7 +7413,7 @@ a {
     }
 
     .seo-plan-header h3 {
-        font-size: 19px;
+        font-size: 23.8px;
     }
 
 }
@@ -7391,11 +7430,11 @@ a {
     }
 
     .seo-pricing-heading h2 {
-        font-size: 25px;
+        font-size: 31.2px;
     }
 
     .seo-pricing-heading p {
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .seo-pricing-grid {
@@ -7423,15 +7462,15 @@ a {
     }
 
     .seo-plan-header h3 {
-        font-size: 22px;
+        font-size: 27.5px;
     }
 
     .seo-plan-header p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .seo-plan-price {
-        font-size: 46px;
+        font-size: 57.5px;
     }
 
     .seo-plan-features {
@@ -7439,12 +7478,12 @@ a {
     }
 
     .seo-feature p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .seo-plan-button {
         min-height: 45px;
-        font-size: 12px;
+        font-size: 15px;
     }
 
 }
@@ -7522,7 +7561,7 @@ a {
     color: #17243b;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 21px;
+    font-size: 26.2px;
     font-weight: 900;
 
     margin-bottom: 18px;
@@ -7542,7 +7581,7 @@ a {
     color: #526176;
 
     font-family: 'Inter', sans-serif;
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.8;
 }
 
@@ -7555,7 +7594,7 @@ a {
     color: #17243b;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 900;
 
     margin-bottom: 23px;
@@ -7600,7 +7639,7 @@ a {
     border-radius: 50%;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 900;
 
     transition: all .25s ease;
@@ -7620,7 +7659,7 @@ a {
     color: #526176;
 
     font-family: 'Inter', sans-serif;
-    font-size: 13px;
+    font-size: 16.2px;
 
     margin-bottom: 13px;
 
@@ -7657,7 +7696,7 @@ a {
 
     border-radius: 50%;
 
-    font-size: 15px;
+    font-size: 18.8px;
     font-weight: 900;
 }
 
@@ -7676,7 +7715,7 @@ a {
     color: #929bab;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 900;
 }
 
@@ -7685,7 +7724,7 @@ a {
     color: #17243b;
 
     font-family: 'Inter', sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 700;
 
     overflow-wrap: anywhere;
@@ -7699,7 +7738,7 @@ a {
 /* WHATSAPP NUMBER */
 
 .seo-footer-phone {
-    font-size: 15px !important;
+    font-size: 18.8px !important;
     font-weight: 900 !important;
 }
 
@@ -7729,7 +7768,7 @@ a {
     border: 1px solid #e5e5e5;
     border-radius: 7px;
 
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 800;
 
     transition: .25s ease;
@@ -7773,7 +7812,7 @@ a {
     color: #657187;
 
     font-family: 'Inter', sans-serif;
-    font-size: 12px;
+    font-size: 15px;
 }
 
 
@@ -7799,7 +7838,7 @@ a {
     border-radius: 4px;
 
     font-family: Arial, sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 900;
 }
 
@@ -7861,7 +7900,7 @@ a {
     }
 
     .seo-footer-bottom p {
-        font-size: 11px;
+        font-size: 13.8px;
         line-height: 1.7;
     }
 
@@ -7895,13 +7934,13 @@ body {
 
 .portfolio-section h2 {
   font-family: 'Manrope', sans-serif;
-  font-size: 19px;
+  font-size: 23.8px;
   font-weight: 800;
   margin-bottom: 12px;
 }
 
 .portfolio-subtitle {
-  font-size: 10px;
+  font-size: 12.5px;
   color: #f1f0fa;
   margin-bottom: 34px;
 }
@@ -7933,14 +7972,14 @@ body {
 .stat-card h3 {
   color: #0bb5c5;
   font-family: 'Manrope', sans-serif;
-  font-size: 25px;
+  font-size: 31.2px;
   font-weight: 800;
   margin-bottom: 3px;
 }
 
 .stat-card p {
   color: #626a78;
-  font-size: 7px;
+  font-size: 8.8px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -7977,7 +8016,7 @@ body {
 }
 
 .footer-column h3 {
-  font-size: 10px;
+  font-size: 12.5px;
   font-weight: 800;
   margin-bottom: 18px;
   color: #242638;
@@ -8000,7 +8039,7 @@ body {
   gap: 7px;
   text-decoration: none;
   color: #19243b;
-  font-size: 14px;
+  font-size: 17.5px;
   font-weight: 800;
   font-family: 'Manrope', sans-serif;
   margin-bottom: 16px;
@@ -8015,11 +8054,11 @@ body {
   background: #0bb5c5;
   color: white;
   border-radius: 6px;
-  font-size: 15px;
+  font-size: 18.8px;
 }
 
 .company-description {
-  font-size: 8px;
+  font-size: 10px;
   line-height: 1.8;
   color: #55545a;
   max-width: 180px;
@@ -8036,7 +8075,7 @@ body {
 
 .footer-column ul li a {
   text-decoration: none;
-  font-size: 8px;
+  font-size: 10px;
   color: #55545a;
   transition: color 0.3s;
 }
@@ -8059,7 +8098,7 @@ body {
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  font-size: 9px;
+  font-size: 11.2px;
   font-weight: 800;
   text-decoration: none;
   box-shadow: 0 2px 6px rgba(0,0,0,0.05);
@@ -8082,13 +8121,13 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 10px;
+  font-size: 12.5px;
 }
 
 .contact-item small {
   display: block;
   color: #777;
-  font-size: 6px;
+  font-size: 7.5px;
   font-weight: 700;
   margin-bottom: 3px;
 }
@@ -8096,7 +8135,7 @@ body {
 .contact-item p,
 .contact-item a {
   color: #333744;
-  font-size: 8px;
+  font-size: 10px;
   line-height: 1.5;
   font-weight: 600;
   text-decoration: none;
@@ -8119,7 +8158,7 @@ body {
   justify-content: space-between;
   gap: 15px;
   color: #777;
-  font-size: 9px;
+  font-size: 11.2px;
 }
 
 
@@ -8177,7 +8216,7 @@ body {
   }
 
   .portfolio-section h2 {
-    font-size: 18px;
+    font-size: 22.5px;
   }
 
 }
@@ -8233,7 +8272,7 @@ a {
     color: #19243b;
     font-family: 'Manrope', sans-serif;
     font-weight: 800;
-    font-size: 17px;
+    font-size: 21.2px;
 }
 
 .brand-icon {
@@ -8245,7 +8284,7 @@ a {
     display: inline-flex;
     justify-content: center;
     align-items: center;
-    font-size: 16px;
+    font-size: 20px;
 }
 
 .main-nav {
@@ -8256,7 +8295,7 @@ a {
 
 .main-nav a {
     color: #30313a;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 600;
     transition: 0.3s;
 }
@@ -8270,7 +8309,7 @@ a {
     display: none;
     border: none;
     background: transparent;
-    font-size: 25px;
+    font-size: 31.2px;
     cursor: pointer;
 }
 
@@ -8294,13 +8333,13 @@ a {
 
 .about-hero h1 {
     font-family: 'Manrope', sans-serif;
-    font-size: 27px;
+    font-size: 33.8px;
     font-weight: 800;
     margin-bottom: 9px;
 }
 
 .about-hero p {
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 600;
 }
 
@@ -8336,7 +8375,7 @@ a {
 .section-label {
     display: inline-block;
     color: #08b6c5;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 800;
     letter-spacing: 1px;
     margin-bottom: 8px;
@@ -8344,14 +8383,14 @@ a {
 
 .about-text h2 {
     font-family: 'Manrope', sans-serif;
-    font-size: 26px;
+    font-size: 32.5px;
     font-weight: 800;
     margin-bottom: 13px;
 }
 
 .about-description {
     color: #646b75;
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.9;
     margin-bottom: 20px;
 }
@@ -8373,18 +8412,18 @@ a {
     justify-content: center;
     align-items: center;
     color: #08b6c5;
-    font-size: 18px;
+    font-size: 22.5px;
 }
 
 .feature-item h3 {
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 800;
     margin-bottom: 6px;
 }
 
 .feature-item p {
     color: #69717a;
-    font-size: 10px;
+    font-size: 12.5px;
     line-height: 1.8;
 }
 
@@ -8429,13 +8468,13 @@ a {
 }
 
 .experience-badge strong {
-    font-size: 18px;
+    font-size: 22.5px;
     color: #08b6c5;
     font-weight: 800;
 }
 
 .experience-badge span {
-    font-size: 7px;
+    font-size: 8.8px;
     text-align: center;
     line-height: 1.4;
     color: #333333;
@@ -8460,13 +8499,13 @@ a {
 
 .portfolio-section h2 {
     font-family: 'Manrope', sans-serif;
-    font-size: 20px;
+    font-size: 25px;
     font-weight: 800;
     margin-bottom: 12px;
 }
 
 .portfolio-subtitle {
-    font-size: 10px;
+    font-size: 12.5px;
     color: #f1f0fa;
     margin-bottom: 34px;
 }
@@ -8498,14 +8537,14 @@ a {
 .stat-card h3 {
     color: #0bb5c5;
     font-family: 'Manrope', sans-serif;
-    font-size: 25px;
+    font-size: 31.2px;
     font-weight: 800;
     margin-bottom: 3px;
 }
 
 .stat-card p {
     color: #626a78;
-    font-size: 7px;
+    font-size: 8.8px;
     font-weight: 800;
     letter-spacing: 1px;
 }
@@ -8542,7 +8581,7 @@ a {
 }
 
 .footer-column h3 {
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     margin-bottom: 20px;
     color: #242638;
@@ -8565,13 +8604,13 @@ a {
     gap: 8px;
     color: #19243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 17px;
+    font-size: 21.2px;
     font-weight: 800;
     margin-bottom: 17px;
 }
 
 .company-description {
-    font-size: 10px;
+    font-size: 12.5px;
     line-height: 1.8;
     color: #55545a;
     max-width: 240px;
@@ -8587,7 +8626,7 @@ a {
 }
 
 .footer-column ul li a {
-    font-size: 10px;
+    font-size: 12.5px;
     color: #55545a;
     transition: color 0.3s;
 }
@@ -8610,7 +8649,7 @@ a {
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
     box-shadow: 0 2px 6px rgba(0,0,0,0.05);
 }
@@ -8632,13 +8671,13 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 12px;
+    font-size: 15px;
 }
 
 .contact-item small {
     display: block;
     color: #777777;
-    font-size: 7px;
+    font-size: 8.8px;
     font-weight: 700;
     margin-bottom: 4px;
 }
@@ -8646,7 +8685,7 @@ a {
 .contact-item p,
 .contact-item a {
     color: #333744;
-    font-size: 10px;
+    font-size: 12.5px;
     line-height: 1.5;
     font-weight: 600;
     overflow-wrap: anywhere;
@@ -8668,7 +8707,7 @@ a {
     justify-content: space-between;
     gap: 15px;
     color: #777777;
-    font-size: 10px;
+    font-size: 12.5px;
 }
 
 
@@ -8863,7 +8902,7 @@ a {
     color: #19243b;
     font-family: 'Manrope', sans-serif;
     font-weight: 800;
-    font-size: 20px;
+    font-size: 25px;
 }
 
 .brand-icon {
@@ -8875,7 +8914,7 @@ a {
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 17px;
+    font-size: 21.2px;
 }
 
 .main-nav {
@@ -8886,7 +8925,7 @@ a {
 
 .main-nav a {
     color: #30313a;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     transition: 0.3s;
 }
@@ -8900,7 +8939,7 @@ a {
     display: none;
     border: none;
     background: transparent;
-    font-size: 27px;
+    font-size: 33.8px;
     cursor: pointer;
 }
 
@@ -8926,13 +8965,13 @@ a {
 
 .team-hero h1 {
     font-family: 'Manrope', sans-serif;
-    font-size: 38px;
+    font-size: 47.5px;
     font-weight: 800;
     margin-bottom: 13px;
 }
 
 .team-hero p {
-    font-size: 14px;
+    font-size: 17.5px;
     font-weight: 600;
 }
 
@@ -9051,7 +9090,7 @@ a {
     display: inline-block;
     padding: 7px 14px;
     border-radius: 20px;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
     letter-spacing: 0.6px;
     margin-bottom: 12px;
@@ -9079,7 +9118,7 @@ a {
 
 .team-info h2 {
     font-family: 'Manrope', sans-serif;
-    font-size: 30px;
+    font-size: 37.5px;
     font-weight: 800;
     color: #202436;
     margin-bottom: 7px;
@@ -9087,14 +9126,14 @@ a {
 
 .team-info h3 {
     font-family: 'Manrope', sans-serif;
-    font-size: 22px;
+    font-size: 27.5px;
     font-weight: 800;
     color: #202436;
     margin-bottom: 9px;
 }
 
 .team-info h4 {
-    font-size: 11px;
+    font-size: 13.8px;
     color: #08aebd;
     font-weight: 800;
     letter-spacing: 0.5px;
@@ -9102,7 +9141,7 @@ a {
 }
 
 .team-info p {
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.9;
     color: #6c707a;
 }
@@ -9137,15 +9176,15 @@ a {
 }
 
 .member-card .team-info h3 {
-    font-size: 21px;
+    font-size: 26.2px;
 }
 
 .member-card .team-info h4 {
-    font-size: 10px;
+    font-size: 12.5px;
 }
 
 .member-card .team-info p {
-    font-size: 11px;
+    font-size: 13.8px;
 }
 
 
@@ -9182,7 +9221,7 @@ a {
 }
 
 .footer-column h3 {
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 800;
     margin-bottom: 22px;
     color: #242638;
@@ -9205,13 +9244,13 @@ a {
     gap: 9px;
     color: #19243b;
     font-family: 'Manrope', sans-serif;
-    font-size: 19px;
+    font-size: 23.8px;
     font-weight: 800;
     margin-bottom: 18px;
 }
 
 .company-description {
-    font-size: 11px;
+    font-size: 13.8px;
     line-height: 1.9;
     color: #55545a;
     max-width: 260px;
@@ -9227,7 +9266,7 @@ a {
 }
 
 .footer-column ul li a {
-    font-size: 11px;
+    font-size: 13.8px;
     color: #55545a;
     transition: color 0.3s;
 }
@@ -9250,7 +9289,7 @@ a {
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
 }
@@ -9272,13 +9311,13 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 13px;
+    font-size: 16.2px;
 }
 
 .contact-item small {
     display: block;
     color: #777;
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 700;
     margin-bottom: 4px;
 }
@@ -9286,7 +9325,7 @@ a {
 .contact-item p,
 .contact-item a {
     color: #333744;
-    font-size: 11px;
+    font-size: 13.8px;
     line-height: 1.6;
     font-weight: 600;
     overflow-wrap: anywhere;
@@ -9310,7 +9349,7 @@ a {
     justify-content: space-between;
     gap: 15px;
     color: #777;
-    font-size: 11px;
+    font-size: 13.8px;
 }
 
 
@@ -9375,11 +9414,11 @@ a {
     }
 
     .team-hero h1 {
-        font-size: 31px;
+        font-size: 38.8px;
     }
 
     .team-hero p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .team-section {
@@ -9496,7 +9535,7 @@ a {
 
 .join-team-card h2 {
     font-family: 'Manrope', sans-serif;
-    font-size: 27px;
+    font-size: 33.8px;
     font-weight: 800;
     color: #ffffff;
     margin-bottom: 15px;
@@ -9505,7 +9544,7 @@ a {
 .join-team-card p {
     max-width: 520px;
     color: #e0deeb;
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.9;
     margin-bottom: 25px;
 }
@@ -9519,7 +9558,7 @@ a {
     background: #ffc400;
     color: #ffffff;
     border-radius: 30px;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     letter-spacing: 0.4px;
     transition: all 0.3s ease;
@@ -9547,7 +9586,7 @@ a {
     }
 
     .join-team-card h2 {
-        font-size: 24px;
+        font-size: 30px;
     }
 
 }
@@ -9568,11 +9607,11 @@ a {
     }
 
     .join-team-card h2 {
-        font-size: 21px;
+        font-size: 26.2px;
     }
 
     .join-team-card p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .join-team-btn {
@@ -9632,7 +9671,7 @@ a {
     color: #19243b;
     font-family: 'Manrope', sans-serif;
     font-weight: 800;
-    font-size: 17px;
+    font-size: 21.2px;
 }
 
 .brand-icon {
@@ -9661,7 +9700,7 @@ a {
     gap: 4px;
     height: 55px;
     color: #383838;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     white-space: nowrap;
 }
@@ -9708,7 +9747,7 @@ a {
     display: block;
     padding: 11px 14px;
     color: #333;
-    font-size: 12px;
+    font-size: 15px;
 }
 
 .dropdown-menu a:hover {
@@ -9724,7 +9763,7 @@ a {
     display: none;
     background: none;
     border: none;
-    font-size: 24px;
+    font-size: 30px;
     cursor: pointer;
 }
 
@@ -9752,13 +9791,13 @@ a {
 
 .review-hero h1 {
     font-family: 'Manrope', sans-serif;
-    font-size: 34px;
+    font-size: 42.5px;
     font-weight: 800;
     margin-bottom: 10px;
 }
 
 .review-hero p {
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.7;
     font-weight: 600;
     max-width: 520px;
@@ -9814,12 +9853,12 @@ a {
 
 .rating-stars {
     color: #f6b900;
-    font-size: 22px;
+    font-size: 27.5px;
     letter-spacing: 2px;
 }
 
 .rating-summary p {
-    font-size: 11px;
+    font-size: 13.8px;
     color: #363b46;
 }
 
@@ -9845,7 +9884,7 @@ a {
 
 .review-form-card h2 {
     font-family: 'Manrope', sans-serif;
-    font-size: 20px;
+    font-size: 25px;
     font-weight: 800;
     text-align: center;
     margin-bottom: 23px;
@@ -9868,7 +9907,7 @@ a {
     border-radius: 7px;
     padding: 13px 14px;
     font-family: 'Inter', sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     color: #303744;
     outline: none;
     transition: border-color .3s, box-shadow .3s;
@@ -9912,7 +9951,7 @@ a {
     border: none;
     border-radius: 8px;
     font-family: 'Inter', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     cursor: pointer;
     transition: all .3s ease;
@@ -9925,7 +9964,7 @@ a {
 }
 
 .form-note {
-    font-size: 10px;
+    font-size: 12.5px;
     line-height: 1.7;
     color: #969ba3;
     margin-top: 12px;
@@ -9944,14 +9983,14 @@ a {
 
 .client-reviews-heading h2 {
     font-family: 'Manrope', sans-serif;
-    font-size: 21px;
+    font-size: 26.2px;
     font-weight: 800;
     color: #202436;
     margin-bottom: 9px;
 }
 
 .client-reviews-heading p {
-    font-size: 12px;
+    font-size: 15px;
     color: #858b94;
 }
 
@@ -9996,7 +10035,7 @@ a {
     .main-nav > a,
     .nav-dropdown-link {
         height: 42px;
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .main-nav > a.active::after {
@@ -10039,11 +10078,11 @@ a {
     }
 
     .review-hero h1 {
-        font-size: 28px;
+        font-size: 35px;
     }
 
     .review-hero p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .review-section {
@@ -10063,17 +10102,17 @@ a {
     }
 
     .review-form-card h2 {
-        font-size: 19px;
+        font-size: 23.8px;
     }
 
     .form-group input,
     .form-group select,
     .form-group textarea {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .client-reviews-heading h2 {
-        font-size: 19px;
+        font-size: 23.8px;
     }
 
 }
@@ -10135,7 +10174,7 @@ a {
     color: #19243b;
     font-family: 'Manrope', sans-serif;
     font-weight: 800;
-    font-size: 17px;
+    font-size: 21.2px;
 }
 
 .brand-icon {
@@ -10147,7 +10186,7 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 16px;
+    font-size: 20px;
 }
 
 .main-nav {
@@ -10166,7 +10205,7 @@ a {
     gap: 4px;
     height: 55px;
     color: #383838;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     white-space: nowrap;
     transition: color .3s ease;
@@ -10203,7 +10242,7 @@ a {
 }
 
 .dropdown-arrow {
-    font-size: 14px;
+    font-size: 17.5px;
     margin-left: 2px;
     transition: transform .3s ease;
 }
@@ -10225,7 +10264,7 @@ a {
     display: block;
     padding: 11px 15px;
     color: #333333;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 500;
     transition: .3s;
 }
@@ -10247,7 +10286,7 @@ a {
     display: none;
     border: none;
     background: transparent;
-    font-size: 25px;
+    font-size: 31.2px;
     cursor: pointer;
 }
 
@@ -10275,13 +10314,13 @@ a {
 
 .review-hero h1 {
     font-family: 'Manrope', sans-serif;
-    font-size: 36px;
+    font-size: 45px;
     font-weight: 800;
     margin-bottom: 12px;
 }
 
 .review-hero p {
-    font-size: 14px;
+    font-size: 17.5px;
     line-height: 1.8;
     font-weight: 600;
     max-width: 570px;
@@ -10337,12 +10376,12 @@ a {
 
 .rating-stars {
     color: #f6b900;
-    font-size: 24px;
+    font-size: 30px;
     letter-spacing: 2px;
 }
 
 .rating-summary p {
-    font-size: 12px;
+    font-size: 15px;
     color: #363b46;
 }
 
@@ -10368,7 +10407,7 @@ a {
 
 .review-form-card h2 {
     font-family: 'Manrope', sans-serif;
-    font-size: 21px;
+    font-size: 26.2px;
     font-weight: 800;
     text-align: center;
     margin-bottom: 24px;
@@ -10391,7 +10430,7 @@ a {
     border-radius: 7px;
     padding: 13px 15px;
     font-family: 'Inter', sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     color: #303744;
     outline: none;
     transition: border-color .3s, box-shadow .3s;
@@ -10435,7 +10474,7 @@ a {
     border: none;
     border-radius: 8px;
     font-family: 'Inter', sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     letter-spacing: .3px;
     cursor: pointer;
@@ -10449,7 +10488,7 @@ a {
 }
 
 .form-note {
-    font-size: 10px;
+    font-size: 12.5px;
     line-height: 1.7;
     color: #969ba3;
     margin-top: 12px;
@@ -10470,14 +10509,14 @@ a {
 
 .client-reviews-heading h2 {
     font-family: 'Manrope', sans-serif;
-    font-size: 25px;
+    font-size: 31.2px;
     font-weight: 800;
     color: #202436;
     margin-bottom: 10px;
 }
 
 .client-reviews-heading p {
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.7;
     color: #858b94;
 }
@@ -10542,7 +10581,7 @@ a {
     justify-content: center;
     align-items: center;
     font-family: 'Manrope', sans-serif;
-    font-size: 17px;
+    font-size: 21.2px;
     font-weight: 800;
     color: #ffffff;
     border: 2px solid rgba(8,182,197,0.25);
@@ -10583,7 +10622,7 @@ a {
 .client-details h3 {
     font-family: 'Manrope', sans-serif;
     color: #202436;
-    font-size: 14px;
+    font-size: 17.5px;
     font-weight: 800;
     margin-bottom: 4px;
 }
@@ -10597,13 +10636,13 @@ a {
 
 .verified {
     color: #08aebd;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 700;
 }
 
 .stars {
     color: #f2b900;
-    font-size: 14px;
+    font-size: 17.5px;
     letter-spacing: 1px;
 }
 
@@ -10611,7 +10650,7 @@ a {
 /* REVIEW TEXT */
 
 .testimonial-text {
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.8;
     color: #626a75;
     margin-bottom: 13px;
@@ -10619,7 +10658,7 @@ a {
 
 .client-role {
     display: block;
-    font-size: 10px;
+    font-size: 12.5px;
     color: #9a9da5;
     font-weight: 500;
 }
@@ -10637,7 +10676,7 @@ a {
 
     .main-nav > a,
     .nav-dropdown-link {
-        font-size: 11px;
+        font-size: 13.8px;
     }
 
     .testimonials-grid {
@@ -10689,7 +10728,7 @@ a {
     .main-nav > a,
     .nav-dropdown-link {
         height: 42px;
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .main-nav > a.active::after {
@@ -10732,11 +10771,11 @@ a {
     }
 
     .review-hero h1 {
-        font-size: 29px;
+        font-size: 36.2px;
     }
 
     .review-hero p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .review-section {
@@ -10756,13 +10795,13 @@ a {
     }
 
     .review-form-card h2 {
-        font-size: 19px;
+        font-size: 23.8px;
     }
 
     .form-group input,
     .form-group select,
     .form-group textarea {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .client-reviews-heading {
@@ -10770,11 +10809,11 @@ a {
     }
 
     .client-reviews-heading h2 {
-        font-size: 22px;
+        font-size: 27.5px;
     }
 
     .client-reviews-heading p {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .client-testimonials {
@@ -10797,11 +10836,11 @@ a {
     }
 
     .client-details h3 {
-        font-size: 14px;
+        font-size: 17.5px;
     }
 
     .testimonial-text {
-        font-size: 12px;
+        font-size: 15px;
         line-height: 1.8;
     }
 
@@ -10863,7 +10902,7 @@ a {
     margin-bottom: 20px;
     color: #202436;
     font-family: 'Manrope', sans-serif;
-    font-size: 21px;
+    font-size: 26.2px;
     font-weight: 800;
 }
 
@@ -10876,13 +10915,13 @@ a {
     background: #08b6c5;
     color: #ffffff;
     border-radius: 7px;
-    font-size: 17px;
+    font-size: 21.2px;
 }
 
 .footer-description {
     max-width: 260px;
     color: #55545a;
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.9;
     margin-bottom: 20px;
 }
@@ -10906,7 +10945,7 @@ a {
     align-items: center;
     background: #ffffff;
     color: #1688b8;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 800;
     box-shadow: 0 2px 7px rgba(0,0,0,.04);
     transition: all .3s ease;
@@ -10928,7 +10967,7 @@ a {
     position: relative;
     color: #202436;
     font-family: 'Manrope', sans-serif;
-    font-size: 15px;
+    font-size: 18.8px;
     font-weight: 800;
     margin-bottom: 25px;
 }
@@ -10954,7 +10993,7 @@ a {
 
 .footer-links ul li a {
     color: #55545a;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 500;
     transition: color .3s ease;
 }
@@ -10986,7 +11025,7 @@ a {
     background: #e6faff;
     color: #08aebe;
     border-radius: 50%;
-    font-size: 14px;
+    font-size: 17.5px;
 }
 
 .whatsapp-icon {
@@ -10997,7 +11036,7 @@ a {
 .footer-contact-item small {
     display: block;
     color: #92949b;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 800;
     letter-spacing: .4px;
     margin-bottom: 5px;
@@ -11008,7 +11047,7 @@ a {
 .footer-contact-item a {
     display: block;
     color: #333744;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     line-height: 1.6;
     overflow-wrap: anywhere;
@@ -11040,7 +11079,7 @@ a {
     background: #ffffff;
     border: 1px solid #e8e8e8;
     border-radius: 7px;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     box-shadow: 0 2px 5px rgba(0,0,0,.03);
     transition: .3s ease;
@@ -11052,7 +11091,7 @@ a {
 
 .fiverr-button span {
     color: #1dbf73;
-    font-size: 14px;
+    font-size: 17.5px;
 }
 
 .upwork-button {
@@ -11088,7 +11127,7 @@ a {
 
 .footer-bottom p {
     color: #77736e;
-    font-size: 12px;
+    font-size: 15px;
 }
 
 
@@ -11109,7 +11148,7 @@ a {
     background: #ffffff;
     border: 1px solid #e8e5e1;
     border-radius: 4px;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 900;
     box-shadow: 0 2px 4px rgba(0,0,0,.03);
 }
@@ -11214,7 +11253,7 @@ a {
     }
 
     .footer-brand {
-        font-size: 20px;
+        font-size: 25px;
     }
 
     .footer-description {
@@ -11222,7 +11261,7 @@ a {
     }
 
     .footer-bottom p {
-        font-size: 11px;
+        font-size: 13.8px;
     }
 
     .payment-methods {
@@ -11298,7 +11337,7 @@ a {
 
     color: #202436;
     font-family: 'Manrope', sans-serif;
-    font-size: 21px;
+    font-size: 26.2px;
     font-weight: 800;
     text-decoration: none;
 }
@@ -11320,7 +11359,7 @@ a {
     margin-bottom: 20px;
 
     color: #55545a;
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.9;
 }
 
@@ -11345,7 +11384,7 @@ a {
     color: #1688b8;
     border-radius: 50%;
 
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 800;
     text-decoration: none;
 }
@@ -11359,7 +11398,7 @@ a {
 
     color: #202436;
     font-family: 'Manrope', sans-serif;
-    font-size: 15px;
+    font-size: 18.8px;
     font-weight: 800;
 }
 
@@ -11388,7 +11427,7 @@ a {
 
 .footer-quick-links ul li a {
     color: #55545a;
-    font-size: 12px;
+    font-size: 15px;
     text-decoration: none;
 }
 
@@ -11427,7 +11466,7 @@ a {
 .footer-contact-row small {
     display: block;
     color: #92949b;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 800;
     margin-bottom: 4px;
 }
@@ -11437,7 +11476,7 @@ a {
 .footer-contact-row a {
     display: block;
     color: #333744;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     line-height: 1.6;
     overflow-wrap: anywhere;
@@ -11467,7 +11506,7 @@ a {
     border: 1px solid #e8e8e8;
     border-radius: 7px;
 
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     text-decoration: none;
 }
@@ -11502,7 +11541,7 @@ a {
 
 .footer-bottom p {
     color: #77736e;
-    font-size: 12px;
+    font-size: 15px;
 }
 
 /* PAYMENT METHODS */
@@ -11525,7 +11564,7 @@ a {
     border: 1px solid #e8e5e1;
     border-radius: 4px;
 
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 900;
 }
 
@@ -11652,7 +11691,7 @@ textarea {
     gap: 11px;
     color: var(--navy);
     font-family: "Manrope", sans-serif;
-    font-size: 25px;
+    font-size: 31.2px;
     font-weight: 800;
     letter-spacing: 1px;
 }
@@ -11665,7 +11704,7 @@ textarea {
     place-items: center;
     border-radius: 13px;
     color: #fff;
-    font-size: 25px;
+    font-size: 31.2px;
     font-weight: 800;
     background: linear-gradient(135deg, #087cf0, #13c9e8);
     box-shadow: 0 7px 18px rgba(8, 124, 240, 0.22);
@@ -11686,7 +11725,7 @@ textarea {
     border-bottom: 3px solid transparent;
     background: transparent;
     color: #27364b;
-    font-size: 14px;
+    font-size: 17.5px;
     font-weight: 650;
     cursor: pointer;
     transition: .2s;
@@ -11734,7 +11773,7 @@ textarea {
     padding: 11px 13px;
     border-radius: 8px;
     color: var(--text);
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 600;
 }
 
@@ -11751,7 +11790,7 @@ textarea {
     border-radius: 10px;
     background: #fff;
     color: var(--navy);
-    font-size: 24px;
+    font-size: 30px;
     cursor: pointer;
 }
 
@@ -11810,7 +11849,7 @@ textarea {
     display: inline-block;
     margin-bottom: 12px;
     color: #0bbbdc;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     letter-spacing: 2px;
 }
@@ -11822,7 +11861,7 @@ textarea {
 .review-hero h1 {
     margin-bottom: 15px;
     font-family: "Manrope", sans-serif;
-    font-size: clamp(38px, 5vw, 58px);
+    font-size: clamp(47.5px, 5vw, 72.5px);
     line-height: 1.12;
     font-weight: 800;
 }
@@ -11831,7 +11870,7 @@ textarea {
     max-width: 650px;
     margin: auto;
     color: rgba(255, 255, 255, .86);
-    font-size: 16px;
+    font-size: 20px;
 }
 
 .review-wave {
@@ -11872,7 +11911,7 @@ textarea {
 .stars {
     color: #f4ad27;
     letter-spacing: 3px;
-    font-size: 22px;
+    font-size: 27.5px;
     white-space: nowrap;
 }
 
@@ -11880,17 +11919,17 @@ textarea {
     display: flex;
     flex-direction: column;
     color: var(--navy);
-    font-size: 14px;
+    font-size: 17.5px;
 }
 
 .rating-summary p strong {
     font-family: "Manrope", sans-serif;
-    font-size: 18px;
+    font-size: 22.5px;
 }
 
 .rating-summary p span {
     color: var(--muted);
-    font-size: 12px;
+    font-size: 15px;
 }
 
 
@@ -11914,7 +11953,7 @@ textarea {
     margin-bottom: 9px;
     color: var(--navy);
     font-family: "Manrope", sans-serif;
-    font-size: clamp(27px, 3vw, 36px);
+    font-size: clamp(33.8px, 3vw, 45px);
     line-height: 1.2;
     font-weight: 800;
 }
@@ -11922,7 +11961,7 @@ textarea {
 .form-heading p,
 .client-reviews-heading p {
     color: var(--muted);
-    font-size: 14px;
+    font-size: 17.5px;
 }
 
 .form-group {
@@ -11933,7 +11972,7 @@ textarea {
     display: block;
     margin-bottom: 8px;
     color: #172b49;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 700;
 }
 
@@ -11948,7 +11987,7 @@ textarea {
     outline: none;
     background: #fbfdff;
     color: var(--text);
-    font-size: 14px;
+    font-size: 17.5px;
     transition: .2s;
 }
 
@@ -11975,7 +12014,7 @@ textarea {
     border-radius: 11px;
     background: linear-gradient(100deg, #087cf0, #08b9dc);
     color: #fff;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 800;
     letter-spacing: .5px;
     cursor: pointer;
@@ -11990,14 +12029,14 @@ textarea {
 .form-note {
     margin-top: 13px;
     color: #7a8799;
-    font-size: 11px;
+    font-size: 13.8px;
     text-align: center;
 }
 
 .form-error {
     margin-top: 10px;
     color: #c62828;
-    font-size: 13px;
+    font-size: 16.2px;
     text-align: center;
 }
 
@@ -12021,7 +12060,7 @@ textarea {
 }
 
 .client-reviews-heading h2 {
-    font-size: clamp(30px, 3.5vw, 40px);
+    font-size: clamp(37.5px, 3.5vw, 50px);
 }
 
 .testimonials-grid {
@@ -12061,7 +12100,7 @@ textarea {
     border-radius: 50%;
     color: #fff;
     font-family: "Manrope", sans-serif;
-    font-size: 19px;
+    font-size: 23.8px;
     font-weight: 800;
 }
 
@@ -12089,31 +12128,31 @@ textarea {
     margin-bottom: 2px;
     color: var(--navy);
     font-family: "Manrope", sans-serif;
-    font-size: 15px;
+    font-size: 18.8px;
     font-weight: 800;
 }
 
 .client-role {
     color: #8491a3;
-    font-size: 11px;
+    font-size: 13.8px;
 }
 
 .testimonial-card .stars {
     margin-bottom: 12px;
-    font-size: 15px;
+    font-size: 18.8px;
     letter-spacing: 2px;
 }
 
 .testimonial-text {
     color: #58677c;
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.8;
 }
 
 .sample-disclaimer {
     margin-top: 28px;
     color: #7b8797;
-    font-size: 11px;
+    font-size: 13.8px;
     text-align: center;
 }
 
@@ -12140,20 +12179,20 @@ textarea {
 .footer-brand {
     margin-bottom: 20px;
     color: #fff;
-    font-size: 24px;
+    font-size: 30px;
 }
 
 .footer-logo-icon {
     width: 41px;
     height: 41px;
-    font-size: 23px;
+    font-size: 28.8px;
 }
 
 .footer-description {
     max-width: 350px;
     margin-bottom: 23px;
     color: #aabbd1;
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.9;
 }
 
@@ -12171,7 +12210,7 @@ textarea {
     border: 1px solid rgba(255, 255, 255, .17);
     border-radius: 9px;
     color: #fff;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 700;
 }
 
@@ -12185,7 +12224,7 @@ textarea {
     margin: 8px 0 22px;
     color: #fff;
     font-family: "Manrope", sans-serif;
-    font-size: 18px;
+    font-size: 22.5px;
     font-weight: 800;
 }
 
@@ -12200,7 +12239,7 @@ textarea {
 .footer-quick-links a,
 .footer-contact a {
     color: #aabbd1;
-    font-size: 13px;
+    font-size: 16.2px;
     overflow-wrap: anywhere;
 }
 
@@ -12225,14 +12264,14 @@ textarea {
     border-radius: 8px;
     background: rgba(12, 151, 225, .16);
     color: #28c9e9;
-    font-size: 13px;
+    font-size: 16.2px;
 }
 
 .footer-contact-row small {
     display: block;
     margin-bottom: 3px;
     color: #6f8eaf;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 800;
     letter-spacing: 1.3px;
 }
@@ -12240,7 +12279,7 @@ textarea {
 .footer-contact-row strong,
 .footer-contact-row p {
     color: #dce7f7;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
 }
 
@@ -12255,7 +12294,7 @@ textarea {
     padding: 9px 16px;
     border-radius: 7px;
     color: #fff;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 800;
 }
 
@@ -12281,7 +12320,7 @@ textarea {
 
 .footer-bottom p {
     color: #8298b3;
-    font-size: 11px;
+    font-size: 13.8px;
 }
 
 .footer-payments {
@@ -12299,7 +12338,7 @@ textarea {
     justify-content: center;
     border-radius: 5px;
     background: #fff;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 900;
     font-style: italic;
 }
@@ -12349,7 +12388,7 @@ textarea {
 
     .main-nav > a,
     .nav-dropdown-link {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .footer-container {
@@ -12402,7 +12441,7 @@ textarea {
         min-height: 47px;
         justify-content: flex-start;
         border-bottom: 1px solid #edf1f6;
-        font-size: 14px;
+        font-size: 17.5px;
     }
 
     .nav-dropdown {
@@ -12445,7 +12484,7 @@ textarea {
     }
 
     .review-hero p {
-        font-size: 14px;
+        font-size: 17.5px;
     }
 
     .review-section {
@@ -12589,7 +12628,7 @@ textarea {
     gap: 11px;
     color: var(--navy);
     font-family: "Manrope", sans-serif;
-    font-size: 25px;
+    font-size: 31.2px;
     font-weight: 800;
     letter-spacing: 1px;
 }
@@ -12602,7 +12641,7 @@ textarea {
     place-items: center;
     border-radius: 13px;
     color: #fff;
-    font-size: 25px;
+    font-size: 31.2px;
     font-weight: 800;
     background: linear-gradient(135deg, #087cf0, #13c9e8);
     box-shadow: 0 7px 18px rgba(8, 124, 240, 0.22);
@@ -12623,7 +12662,7 @@ textarea {
     border-bottom: 3px solid transparent;
     background: transparent;
     color: #27364b;
-    font-size: 14px;
+    font-size: 17.5px;
     font-weight: 650;
     cursor: pointer;
     transition: .2s;
@@ -12671,7 +12710,7 @@ textarea {
     padding: 11px 13px;
     border-radius: 8px;
     color: var(--text);
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 600;
 }
 
@@ -12688,7 +12727,7 @@ textarea {
     border-radius: 10px;
     background: #fff;
     color: var(--navy);
-    font-size: 24px;
+    font-size: 30px;
     cursor: pointer;
 }
 
@@ -12747,7 +12786,7 @@ textarea {
     display: inline-block;
     margin-bottom: 12px;
     color: #0bbbdc;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     letter-spacing: 2px;
 }
@@ -12759,7 +12798,7 @@ textarea {
 .review-hero h1 {
     margin-bottom: 15px;
     font-family: "Manrope", sans-serif;
-    font-size: clamp(38px, 5vw, 58px);
+    font-size: clamp(47.5px, 5vw, 72.5px);
     line-height: 1.12;
     font-weight: 800;
 }
@@ -12768,7 +12807,7 @@ textarea {
     max-width: 650px;
     margin: auto;
     color: rgba(255, 255, 255, .86);
-    font-size: 16px;
+    font-size: 20px;
 }
 
 .review-wave {
@@ -12809,7 +12848,7 @@ textarea {
 .stars {
     color: #f4ad27;
     letter-spacing: 3px;
-    font-size: 22px;
+    font-size: 27.5px;
     white-space: nowrap;
 }
 
@@ -12817,17 +12856,17 @@ textarea {
     display: flex;
     flex-direction: column;
     color: var(--navy);
-    font-size: 14px;
+    font-size: 17.5px;
 }
 
 .rating-summary p strong {
     font-family: "Manrope", sans-serif;
-    font-size: 18px;
+    font-size: 22.5px;
 }
 
 .rating-summary p span {
     color: var(--muted);
-    font-size: 12px;
+    font-size: 15px;
 }
 
 
@@ -12851,7 +12890,7 @@ textarea {
     margin-bottom: 9px;
     color: var(--navy);
     font-family: "Manrope", sans-serif;
-    font-size: clamp(27px, 3vw, 36px);
+    font-size: clamp(33.8px, 3vw, 45px);
     line-height: 1.2;
     font-weight: 800;
 }
@@ -12859,7 +12898,7 @@ textarea {
 .form-heading p,
 .client-reviews-heading p {
     color: var(--muted);
-    font-size: 14px;
+    font-size: 17.5px;
 }
 
 .form-group {
@@ -12870,7 +12909,7 @@ textarea {
     display: block;
     margin-bottom: 8px;
     color: #172b49;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 700;
 }
 
@@ -12885,7 +12924,7 @@ textarea {
     outline: none;
     background: #fbfdff;
     color: var(--text);
-    font-size: 14px;
+    font-size: 17.5px;
     transition: .2s;
 }
 
@@ -12912,7 +12951,7 @@ textarea {
     border-radius: 11px;
     background: linear-gradient(100deg, #087cf0, #08b9dc);
     color: #fff;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 800;
     letter-spacing: .5px;
     cursor: pointer;
@@ -12927,14 +12966,14 @@ textarea {
 .form-note {
     margin-top: 13px;
     color: #7a8799;
-    font-size: 11px;
+    font-size: 13.8px;
     text-align: center;
 }
 
 .form-error {
     margin-top: 10px;
     color: #c62828;
-    font-size: 13px;
+    font-size: 16.2px;
     text-align: center;
 }
 
@@ -12958,7 +12997,7 @@ textarea {
 }
 
 .client-reviews-heading h2 {
-    font-size: clamp(30px, 3.5vw, 40px);
+    font-size: clamp(37.5px, 3.5vw, 50px);
 }
 
 .testimonials-grid {
@@ -12998,7 +13037,7 @@ textarea {
     border-radius: 50%;
     color: #fff;
     font-family: "Manrope", sans-serif;
-    font-size: 19px;
+    font-size: 23.8px;
     font-weight: 800;
 }
 
@@ -13026,31 +13065,31 @@ textarea {
     margin-bottom: 2px;
     color: var(--navy);
     font-family: "Manrope", sans-serif;
-    font-size: 15px;
+    font-size: 18.8px;
     font-weight: 800;
 }
 
 .client-role {
     color: #8491a3;
-    font-size: 11px;
+    font-size: 13.8px;
 }
 
 .testimonial-card .stars {
     margin-bottom: 12px;
-    font-size: 15px;
+    font-size: 18.8px;
     letter-spacing: 2px;
 }
 
 .testimonial-text {
     color: #58677c;
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.8;
 }
 
 .sample-disclaimer {
     margin-top: 28px;
     color: #7b8797;
-    font-size: 11px;
+    font-size: 13.8px;
     text-align: center;
 }
 
@@ -13077,20 +13116,20 @@ textarea {
 .footer-brand {
     margin-bottom: 20px;
     color: #fff;
-    font-size: 24px;
+    font-size: 30px;
 }
 
 .footer-logo-icon {
     width: 41px;
     height: 41px;
-    font-size: 23px;
+    font-size: 28.8px;
 }
 
 .footer-description {
     max-width: 350px;
     margin-bottom: 23px;
     color: #aabbd1;
-    font-size: 13px;
+    font-size: 16.2px;
     line-height: 1.9;
 }
 
@@ -13108,7 +13147,7 @@ textarea {
     border: 1px solid rgba(255, 255, 255, .17);
     border-radius: 9px;
     color: #fff;
-    font-size: 13px;
+    font-size: 16.2px;
     font-weight: 700;
 }
 
@@ -13122,7 +13161,7 @@ textarea {
     margin: 8px 0 22px;
     color: #fff;
     font-family: "Manrope", sans-serif;
-    font-size: 18px;
+    font-size: 22.5px;
     font-weight: 800;
 }
 
@@ -13137,7 +13176,7 @@ textarea {
 .footer-quick-links a,
 .footer-contact a {
     color: #aabbd1;
-    font-size: 13px;
+    font-size: 16.2px;
     overflow-wrap: anywhere;
 }
 
@@ -13162,14 +13201,14 @@ textarea {
     border-radius: 8px;
     background: rgba(12, 151, 225, .16);
     color: #28c9e9;
-    font-size: 13px;
+    font-size: 16.2px;
 }
 
 .footer-contact-row small {
     display: block;
     margin-bottom: 3px;
     color: #6f8eaf;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 800;
     letter-spacing: 1.3px;
 }
@@ -13177,7 +13216,7 @@ textarea {
 .footer-contact-row strong,
 .footer-contact-row p {
     color: #dce7f7;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
 }
 
@@ -13192,7 +13231,7 @@ textarea {
     padding: 9px 16px;
     border-radius: 7px;
     color: #fff;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 800;
 }
 
@@ -13218,7 +13257,7 @@ textarea {
 
 .footer-bottom p {
     color: #8298b3;
-    font-size: 11px;
+    font-size: 13.8px;
 }
 
 .footer-payments {
@@ -13236,7 +13275,7 @@ textarea {
     justify-content: center;
     border-radius: 5px;
     background: #fff;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 900;
     font-style: italic;
 }
@@ -13286,7 +13325,7 @@ textarea {
 
     .main-nav > a,
     .nav-dropdown-link {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     .footer-container {
@@ -13339,7 +13378,7 @@ textarea {
         min-height: 47px;
         justify-content: flex-start;
         border-bottom: 1px solid #edf1f6;
-        font-size: 14px;
+        font-size: 17.5px;
     }
 
     .nav-dropdown {
@@ -13382,7 +13421,7 @@ textarea {
     }
 
     .review-hero p {
-        font-size: 14px;
+        font-size: 17.5px;
     }
 
     .review-section {
@@ -13520,7 +13559,7 @@ a {
     gap: 8px;
     color: var(--navy);
     font-family: "Manrope", sans-serif;
-    font-size: 20px;
+    font-size: 25px;
     font-weight: 800;
     letter-spacing: .3px;
     white-space: nowrap;
@@ -13533,7 +13572,7 @@ a {
     place-items: center;
     border-radius: 9px;
     color: white;
-    font-size: 20px;
+    font-size: 25px;
     background: linear-gradient(135deg, #087cf0, #13c9e8);
     box-shadow: 0 5px 13px rgba(8, 124, 240, .2);
 }
@@ -13546,7 +13585,7 @@ a {
 
 .main-nav a {
     color: #26364b;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     padding: 8px 0;
     transition: .2s;
@@ -13566,7 +13605,7 @@ a {
     border: 0;
     background: transparent;
     color: var(--navy);
-    font-size: 25px;
+    font-size: 31.2px;
     cursor: pointer;
 }
 
@@ -13621,7 +13660,7 @@ a {
 .faq-hero h1 {
     color: #ffffff;
     font-family: "Manrope", sans-serif;
-    font-size: 36px;
+    font-size: 45px;
     font-weight: 800;
     letter-spacing: -.5px;
 }
@@ -13667,7 +13706,7 @@ a {
     display: block;
     margin-bottom: 5px;
     color: #11a9c9;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 800;
     letter-spacing: 1.5px;
 }
@@ -13675,14 +13714,14 @@ a {
 .faq-heading h2 {
     color: #172b49;
     font-family: "Manrope", sans-serif;
-    font-size: 22px;
+    font-size: 27.5px;
     font-weight: 800;
 }
 
 .faq-heading p {
     margin-top: 6px;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 13.8px;
 }
 
 /* =========================
@@ -13709,7 +13748,7 @@ a {
 }
 
 .faq-item.active {
-    border: 1px solid var(--yellow);
+    border: 1px solid #10B77F;
     box-shadow: 0 3px 12px rgba(180, 145, 20, .09);
 }
 
@@ -13725,7 +13764,7 @@ a {
     text-align: left;
     color: #23344c;
     font-family: "Inter", sans-serif;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 700;
     cursor: pointer;
 }
@@ -13743,7 +13782,7 @@ a {
     border-radius: 50%;
     background: #f0f4f7;
     color: #64748b;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 700;
     transition: .25s;
 }
@@ -13761,7 +13800,7 @@ a {
 
 .faq-chevron {
     color: #91a0af;
-    font-size: 12px;
+    font-size: 15px;
     transition: transform .25s;
 }
 
@@ -13789,7 +13828,7 @@ a {
 .faq-answer p {
     padding: 0 15px 15px 36px;
     color: #657184;
-    font-size: 10px;
+    font-size: 12.5px;
     line-height: 1.8;
 }
 
@@ -13815,14 +13854,14 @@ a {
     margin-bottom: 5px;
     color: var(--navy);
     font-family: "Manrope", sans-serif;
-    font-size: 14px;
+    font-size: 17.5px;
     font-weight: 800;
 }
 
 .faq-help p {
     margin-bottom: 12px;
     color: var(--muted);
-    font-size: 10px;
+    font-size: 12.5px;
 }
 
 .faq-contact-btn {
@@ -13833,7 +13872,7 @@ a {
     border-radius: 5px;
     background: linear-gradient(100deg, #078fce, #28bce5);
     color: #ffffff;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
     transition: .2s;
 }
@@ -13876,7 +13915,7 @@ a {
     }
 
     .main-nav a {
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .faq-hero {
@@ -13884,7 +13923,7 @@ a {
     }
 
     .faq-hero h1 {
-        font-size: 30px;
+        font-size: 37.5px;
     }
 
     .faq-section {
@@ -13899,21 +13938,21 @@ a {
 @media(max-width: 420px) {
 
     .brand-logo {
-        font-size: 18px;
+        font-size: 22.5px;
     }
 
     .faq-heading h2 {
-        font-size: 20px;
+        font-size: 25px;
     }
 
     .faq-question {
-        font-size: 10px;
+        font-size: 12.5px;
         padding: 10px;
     }
 
     .faq-answer p {
         padding-left: 32px;
-        font-size: 9px;
+        font-size: 11.2px;
     }
 }
 
@@ -13952,20 +13991,20 @@ a {
     margin-bottom: 15px;
     color: #172c49;
     font-family: "Manrope", sans-serif;
-    font-size: 15px;
+    font-size: 18.8px;
     font-weight: 800;
     text-decoration: none;
 }
 
 .footer-logo-icon {
     color: #09a9d2;
-    font-size: 21px;
+    font-size: 26.2px;
     font-weight: 900;
 }
 
 .footer-description {
     color: #5f6b7c;
-    font-size: 8px;
+    font-size: 10px;
     line-height: 1.7;
     margin-bottom: 13px;
 }
@@ -13983,7 +14022,7 @@ a {
     border-radius: 50%;
     background: white;
     color: #168ac1;
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 800;
     text-decoration: none;
 }
@@ -13993,7 +14032,7 @@ a {
     position: relative;
     color: #182c47;
     font-family: "Manrope", sans-serif;
-    font-size: 10px;
+    font-size: 12.5px;
     margin-bottom: 16px;
 }
 
@@ -14018,7 +14057,7 @@ a {
 
 .footer-quick-links a {
     color: #687386;
-    font-size: 8px;
+    font-size: 10px;
     text-decoration: none;
 }
 
@@ -14042,13 +14081,13 @@ a {
     border-radius: 50%;
     background: #e5f8fb;
     color: #08a6c8;
-    font-size: 8px;
+    font-size: 10px;
 }
 
 .footer-contact-row small {
     display: block;
     color: #9aa3ad;
-    font-size: 6px;
+    font-size: 7.5px;
     font-weight: 700;
     margin-bottom: 2px;
 }
@@ -14057,7 +14096,7 @@ a {
 .footer-contact-row p,
 .footer-contact-row a {
     color: #29394e;
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 600;
     text-decoration: none;
     overflow-wrap: anywhere;
@@ -14077,7 +14116,7 @@ a {
     border-radius: 3px;
     background: white;
     color: #269b63;
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 800;
     text-decoration: none;
 }
@@ -14095,7 +14134,7 @@ a {
 
 .footer-bottom p {
     color: #788294;
-    font-size: 8px;
+    font-size: 10px;
 }
 
 .footer-payments {
@@ -14112,7 +14151,7 @@ a {
     background: white;
     border: 1px solid #e7e7e7;
     border-radius: 3px;
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 900;
 }
 
@@ -14223,7 +14262,7 @@ a {
     gap: 8px;
     color: #10264a;
     font-family: "Manrope", sans-serif;
-    font-size: 20px;
+    font-size: 25px;
     font-weight: 800;
 }
 
@@ -14235,7 +14274,7 @@ a {
     border-radius: 9px;
     color: white;
     background: linear-gradient(135deg,#087cf0,#13c9e8);
-    font-size: 20px;
+    font-size: 25px;
 }
 
 .contact-nav {
@@ -14246,7 +14285,7 @@ a {
 
 .contact-nav a {
     color: #26364b;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     padding: 8px 0;
     transition: .2s;
@@ -14265,7 +14304,7 @@ a {
     display: none;
     border: 0;
     background: none;
-    font-size: 25px;
+    font-size: 31.2px;
     cursor: pointer;
     color: #10264a;
 }
@@ -14293,14 +14332,14 @@ a {
 .contact-hero h1 {
     color: #fff;
     font-family: "Manrope", sans-serif;
-    font-size: 34px;
+    font-size: 42.5px;
     font-weight: 800;
     margin-bottom: 6px;
 }
 
 .contact-hero p {
     color: rgba(255,255,255,.95);
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 500;
 }
 
@@ -14353,7 +14392,7 @@ a {
 .contact-eyebrow {
     display: block;
     color: #30c6e6;
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 800;
     letter-spacing: 1.5px;
     margin-bottom: 8px;
@@ -14362,7 +14401,7 @@ a {
 .contact-info-panel h2 {
     color: #fff;
     font-family: "Manrope", sans-serif;
-    font-size: 17px;
+    font-size: 21.2px;
     line-height: 1.4;
     font-weight: 800;
     margin-bottom: 8px;
@@ -14370,7 +14409,7 @@ a {
 
 .contact-info-intro {
     color: #c0c3d1;
-    font-size: 10px;
+    font-size: 12.5px;
     line-height: 1.7;
     margin-bottom: 22px;
 }
@@ -14396,13 +14435,13 @@ a {
     border-radius: 8px;
     background: #08a6c8;
     color: white;
-    font-size: 13px;
+    font-size: 16.2px;
 }
 
 .contact-info-item small {
     display: block;
     color: #9ea5bd;
-    font-size: 7px;
+    font-size: 8.8px;
     font-weight: 700;
     margin-bottom: 4px;
 }
@@ -14410,7 +14449,7 @@ a {
 .contact-info-item a,
 .contact-info-item p {
     color: #fff;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 600;
     overflow-wrap: anywhere;
 }
@@ -14423,7 +14462,7 @@ a {
 
 .contact-follow-title {
     color: #c2c7d7;
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 800;
     margin-bottom: 12px;
     letter-spacing: .8px;
@@ -14442,7 +14481,7 @@ a {
     place-items: center;
     border-radius: 6px;
     color: white;
-    font-size: 11px;
+    font-size: 13.8px;
     font-weight: 800;
     transition: .2s;
 }
@@ -14469,14 +14508,14 @@ a {
 .contact-form-panel h2 {
     color: #172b49;
     font-family: "Manrope", sans-serif;
-    font-size: 18px;
+    font-size: 22.5px;
     font-weight: 800;
     margin-bottom: 5px;
 }
 
 .contact-form-subtitle {
     color: #8994a4;
-    font-size: 9px;
+    font-size: 11.2px;
     line-height: 1.6;
     margin-bottom: 19px;
 }
@@ -14498,7 +14537,7 @@ a {
 .contact-field label {
     display: block;
     color: #39465a;
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 800;
     margin-bottom: 6px;
 }
@@ -14513,7 +14552,7 @@ a {
     outline: none;
     color: #34445a;
     font-family: "Inter", sans-serif;
-    font-size: 9px;
+    font-size: 11.2px;
     transition: .2s;
 }
 
@@ -14554,7 +14593,7 @@ a {
     background: linear-gradient(100deg,#ffc400,#f5b900);
     color: #252b36;
     font-family: "Inter", sans-serif;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 800;
     cursor: pointer;
     transition: .2s;
@@ -14570,7 +14609,7 @@ a {
     margin-top: 9px;
     color: #9aa3b0;
     text-align: center;
-    font-size: 8px;
+    font-size: 10px;
     line-height: 1.5;
 }
 
@@ -14588,7 +14627,7 @@ a {
 .contact-platform-heading {
     text-align: center;
     color: #9aa4b1;
-    font-size: 7px;
+    font-size: 8.8px;
     font-weight: 800;
     letter-spacing: 1.1px;
     margin-bottom: 15px;
@@ -14621,7 +14660,7 @@ a {
     place-items: center;
     border-radius: 7px;
     color: #fff;
-    font-size: 14px;
+    font-size: 17.5px;
     font-weight: 800;
 }
 
@@ -14633,13 +14672,13 @@ a {
 .upwork-icon { background: #42a96b; }
 
 .contact-platform strong {
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 800;
 }
 
 .contact-platform small {
     color: #9aa4b1;
-    font-size: 7px;
+    font-size: 8.8px;
 }
 
 
@@ -14656,7 +14695,7 @@ a {
 
 .contact-map-heading span {
     color: #11a8c8;
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 800;
     letter-spacing: 1px;
 }
@@ -14665,7 +14704,7 @@ a {
     margin-top: 4px;
     color: #172b49;
     font-family: "Manrope", sans-serif;
-    font-size: 19px;
+    font-size: 23.8px;
     font-weight: 800;
 }
 
@@ -14717,7 +14756,7 @@ a {
     }
 
     .contact-nav a {
-        font-size: 13px;
+        font-size: 16.2px;
     }
 
     .contact-main {
@@ -14746,7 +14785,7 @@ a {
 @media(max-width:420px) {
 
     .contact-hero h1 {
-        font-size: 29px;
+        font-size: 36.2px;
     }
 
     .contact-form-grid {
@@ -14797,20 +14836,20 @@ a {
     margin-bottom: 15px;
     color: #172c49;
     font-family: "Manrope", sans-serif;
-    font-size: 17px;
+    font-size: 21.2px;
     font-weight: 800;
     text-decoration: none;
 }
 
 .footer-logo-icon {
     color: #09a9d2;
-    font-size: 22px;
+    font-size: 27.5px;
     font-weight: 900;
 }
 
 .footer-description {
     color: #5f6b7c;
-    font-size: 10px;
+    font-size: 12.5px;
     line-height: 1.7;
     margin-bottom: 15px;
 }
@@ -14829,7 +14868,7 @@ a {
     border-radius: 50%;
     background: #fff;
     color: #168ac1;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 800;
     text-decoration: none;
     box-shadow: 0 2px 5px #00000008;
@@ -14845,7 +14884,7 @@ a {
     position: relative;
     color: #182c47;
     font-family: "Manrope", sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     margin-bottom: 19px;
 }
 
@@ -14870,7 +14909,7 @@ a {
 
 .footer-quick-links a {
     color: #687386;
-    font-size: 10px;
+    font-size: 12.5px;
     text-decoration: none;
 }
 
@@ -14894,13 +14933,13 @@ a {
     border-radius: 50%;
     background: #e5f8fb;
     color: #08a6c8;
-    font-size: 10px;
+    font-size: 12.5px;
 }
 
 .footer-contact-row small {
     display: block;
     color: #9aa3ad;
-    font-size: 7px;
+    font-size: 8.8px;
     font-weight: 700;
     margin-bottom: 3px;
 }
@@ -14909,7 +14948,7 @@ a {
 .footer-contact-row p,
 .footer-contact-row a {
     color: #29394e;
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 600;
     text-decoration: none;
     overflow-wrap: anywhere;
@@ -14929,7 +14968,7 @@ a {
     border-radius: 4px;
     background: #fff;
     color: #269b63;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 800;
     text-decoration: none;
 }
@@ -14951,7 +14990,7 @@ a {
 
 .footer-bottom p {
     color: #788294;
-    font-size: 9px;
+    font-size: 11.2px;
 }
 
 .footer-payments {
@@ -14968,7 +15007,7 @@ a {
     background: white;
     border: 1px solid #e7e7e7;
     border-radius: 3px;
-    font-size: 9px;
+    font-size: 11.2px;
     font-weight: 900;
 }
 
@@ -15030,5 +15069,1464 @@ a {
     .footer-company,
     .footer-contact {
         grid-column: auto;
+    }
+}
+
+
+/* =========================================================
+   LINKIFY COLOR OVERRIDES
+   Icons: #10B77F
+   Button backgrounds: #10B77F
+   Button text: #FFFFFF
+   Existing font sizes and layout remain unchanged.
+========================================================= */
+
+/* ALL BUTTON BACKGROUNDS AND BUTTON TEXT */
+.btn,
+.hero-button,
+.package-button,
+.custom-services .btn,
+.why-choose-button,
+.reviews-button,
+.faq-contact-button,
+.publisher-buy-btn,
+.seo-pricing-button,
+.seo-plan-button,
+.join-team-btn,
+.submit-review-btn,
+.platform-button,
+.fiverr-button,
+.upwork-button,
+.fiverr-btn,
+.upwork-btn,
+.faq-contact-btn,
+.contact-submit-btn,
+.niche-pill,
+.seo-niche-buttons span {
+    background: #10B77F !important;
+    background-color: #10B77F !important;
+    color: #FFFFFF !important;
+}
+
+/* KEEP BUTTON COLORS THE SAME ON HOVER, FOCUS, AND ACTIVE */
+.btn:hover,
+.btn:focus,
+.btn:active,
+.hero-button:hover,
+.hero-button:focus,
+.hero-button:active,
+.package-button:hover,
+.package-button:focus,
+.package-button:active,
+.custom-services .btn:hover,
+.custom-services .btn:focus,
+.custom-services .btn:active,
+.why-choose-button:hover,
+.why-choose-button:focus,
+.why-choose-button:active,
+.reviews-button:hover,
+.reviews-button:focus,
+.reviews-button:active,
+.faq-contact-button:hover,
+.faq-contact-button:focus,
+.faq-contact-button:active,
+.publisher-buy-btn:hover,
+.publisher-buy-btn:focus,
+.publisher-buy-btn:active,
+.seo-pricing-button:hover,
+.seo-pricing-button:focus,
+.seo-pricing-button:active,
+.seo-plan-button:hover,
+.seo-plan-button:focus,
+.seo-plan-button:active,
+.join-team-btn:hover,
+.join-team-btn:focus,
+.join-team-btn:active,
+.submit-review-btn:hover,
+.submit-review-btn:focus,
+.submit-review-btn:active,
+.platform-button:hover,
+.platform-button:focus,
+.platform-button:active,
+.fiverr-button:hover,
+.fiverr-button:focus,
+.fiverr-button:active,
+.upwork-button:hover,
+.upwork-button:focus,
+.upwork-button:active,
+.fiverr-btn:hover,
+.fiverr-btn:focus,
+.fiverr-btn:active,
+.upwork-btn:hover,
+.upwork-btn:focus,
+.upwork-btn:active,
+.faq-contact-btn:hover,
+.faq-contact-btn:focus,
+.faq-contact-btn:active,
+.contact-submit-btn:hover,
+.contact-submit-btn:focus,
+.contact-submit-btn:active,
+.niche-pill:hover,
+.niche-pill:focus,
+.niche-pill:active,
+.seo-niche-buttons span:hover,
+.seo-niche-buttons span:focus,
+.seo-niche-buttons span:active {
+    background: #10B77F !important;
+    background-color: #10B77F !important;
+    color: #FFFFFF !important;
+}
+
+/* ALL ICON ELEMENTS GREEN */
+i,
+.fa,
+.fas,
+.far,
+.fab,
+[class*="icon"],
+[class*="Icon"] {
+    color: #10B77F !important;
+}
+
+/* SVG ICONS: preserve existing fill settings, change icon stroke to green */
+[class*="icon"] svg,
+[class*="Icon"] svg,
+.footer-socials svg,
+.seo-footer-socials svg,
+.contact-social-icons svg {
+    color: #10B77F !important;
+    stroke: #10B77F !important;
+}
+
+/* Social media icon links */
+.footer-socials a i,
+.footer-socials a svg,
+.seo-footer-socials a i,
+.seo-footer-socials a svg,
+.contact-social-icons a i,
+.contact-social-icons a svg {
+    color: #10B77F !important;
+    stroke: #10B77F !important;
+}
+
+/* =========================================================
+   LINKIFY FINAL BRAND + READABILITY OVERRIDES
+   All original CSS rules are preserved above.
+   Text sizes in the original stylesheet are increased by 25%.
+   Buttons: green background, white text.
+   Icon containers: green background, white icons.
+   FAQ and footer: green background, white text.
+========================================================= */
+
+:root {
+    --linkify-green: #10B77F;
+    --linkify-white: #FFFFFF;
+}
+
+/* ALL BUTTONS */
+.btn,
+.hero-button,
+.package-button,
+.custom-services .btn,
+.why-choose-button,
+.reviews-button,
+.faq-contact-button,
+.publisher-buy-btn,
+.seo-pricing-button,
+.seo-plan-button,
+.join-team-btn,
+.submit-review-btn,
+.platform-button,
+.fiverr-button,
+.upwork-button,
+.fiverr-btn,
+.upwork-btn,
+.faq-contact-btn,
+.contact-submit-btn,
+.niche-pill,
+button[type="submit"],
+input[type="submit"],
+button[class*="button"],
+a[class*="button"],
+button[class*="-btn"],
+a[class*="-btn"] {
+    background: #10B77F !important;
+    background-color: #10B77F !important;
+    color: #FFFFFF !important;
+    border-color: #10B77F !important;
+}
+
+.btn *,
+.hero-button *,
+.package-button *,
+.custom-services .btn *,
+.why-choose-button *,
+.reviews-button *,
+.faq-contact-button *,
+.publisher-buy-btn *,
+.seo-pricing-button *,
+.seo-plan-button *,
+.join-team-btn *,
+.submit-review-btn *,
+.platform-button *,
+.fiverr-button *,
+.upwork-button *,
+button[type="submit"] *,
+input[type="submit"] * {
+    color: #FFFFFF !important;
+}
+
+.btn:hover,
+.hero-button:hover,
+.package-button:hover,
+.custom-services .btn:hover,
+.why-choose-button:hover,
+.reviews-button:hover,
+.faq-contact-button:hover,
+.publisher-buy-btn:hover,
+.seo-pricing-button:hover,
+.seo-plan-button:hover,
+.join-team-btn:hover,
+.submit-review-btn:hover,
+.platform-button:hover,
+.fiverr-button:hover,
+.upwork-button:hover,
+button[class*="button"]:hover,
+a[class*="button"]:hover,
+button[class*="-btn"]:hover,
+a[class*="-btn"]:hover {
+    background: #10B77F !important;
+    background-color: #10B77F !important;
+    color: #FFFFFF !important;
+    border-color: #10B77F !important;
+}
+
+/* ICON CONTAINERS: GREEN BACKGROUND */
+[class*="icon"],
+[class*="Icon"],
+.footer-socials a,
+.seo-footer-socials a,
+.contact-social-icons a {
+    background-color: #10B77F !important;
+    color: #FFFFFF !important;
+    border-color: #10B77F !important;
+}
+
+/* ICON GLYPHS: WHITE */
+[class*="icon"] i,
+[class*="icon"] svg,
+[class*="icon"] svg *,
+[class*="Icon"] i,
+[class*="Icon"] svg,
+[class*="Icon"] svg *,
+.footer-socials a i,
+.footer-socials a svg,
+.footer-socials a svg *,
+.seo-footer-socials a i,
+.seo-footer-socials a svg,
+.seo-footer-socials a svg *,
+.contact-social-icons a i,
+.contact-social-icons a svg,
+.contact-social-icons a svg *,
+i.fa,
+i.fas,
+i.far,
+i.fab {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+    stroke: #FFFFFF !important;
+}
+
+/* FAQ: GREEN BACKGROUND AND WHITE TEXT */
+.faq-section {
+    background: #10B77F !important;
+    color: #FFFFFF !important;
+}
+
+.faq-section,
+.faq-section h1,
+.faq-section h2,
+.faq-section h3,
+.faq-section h4,
+.faq-section p,
+.faq-section span,
+.faq-section strong,
+.faq-section li,
+.faq-section a,
+.faq-section label,
+.faq-section summary,
+.faq-section .faq-question,
+.faq-section .faq-question-text,
+.faq-section .faq-answer,
+.faq-section .faq-answer p {
+    color: #FFFFFF !important;
+}
+
+.faq-section .faq-item,
+.faq-section .faq-item summary,
+.faq-section .faq-question,
+.faq-section .faq-answer,
+.faq-section .faq-help,
+.faq-section .faq-contact-card {
+    background: #10B77F !important;
+    background-color: #10B77F !important;
+    border-color: rgba(255,255,255,0.55) !important;
+}
+
+.faq-section .faq-plus,
+.faq-section .faq-chevron,
+.faq-section .faq-item summary::after {
+    color: #FFFFFF !important;
+}
+
+.faq-wave path {
+    fill: #10B77F !important;
+}
+
+/* FOOTER: GREEN BACKGROUND AND WHITE TEXT */
+.linkify-footer,
+.linkify-footer::before,
+.linkify-footer::after {
+    background: #10B77F !important;
+    background-color: #10B77F !important;
+}
+
+.linkify-footer,
+.linkify-footer h1,
+.linkify-footer h2,
+.linkify-footer h3,
+.linkify-footer h4,
+.linkify-footer p,
+.linkify-footer span,
+.linkify-footer strong,
+.linkify-footer small,
+.linkify-footer li,
+.linkify-footer a,
+.linkify-footer label,
+.linkify-footer address,
+.linkify-footer .footer-bottom {
+    color: #FFFFFF !important;
+}
+
+.linkify-footer [class*="icon"],
+.linkify-footer [class*="Icon"],
+.linkify-footer .footer-socials a,
+.linkify-footer .seo-footer-socials a {
+    background: #10B77F !important;
+    background-color: #10B77F !important;
+    color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+}
+
+.linkify-footer [class*="icon"] i,
+.linkify-footer [class*="icon"] svg,
+.linkify-footer [class*="icon"] svg *,
+.linkify-footer .footer-socials a i,
+.linkify-footer .footer-socials a svg,
+.linkify-footer .footer-socials a svg *,
+.linkify-footer .seo-footer-socials a i,
+.linkify-footer .seo-footer-socials a svg,
+.linkify-footer .seo-footer-socials a svg * {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+    stroke: #FFFFFF !important;
+}
+
+/* =====================================================================
+   LINKIFY FINAL SITE-WIDE OVERRIDES
+   Most Popular pricing card always visible
+   All footers: green background, white text, slightly larger typography
+   All site headers: white background
+   Added without removing the existing stylesheet rules
+===================================================================== */
+
+/* ---------------------------------------------------------------------
+   HEADER BACKGROUND: KEEP ALL HEADERS WHITE
+--------------------------------------------------------------------- */
+header,
+.site-header,
+.linkify-header,
+.premium-header,
+.main-header,
+.header,
+#site-header,
+#main-header {
+    background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+}
+
+/* Keep header navigation surfaces white as well */
+.site-header .header-container,
+.linkify-header .linkify-nav,
+.premium-header .premium-nav-container,
+.main-header .header-container {
+    background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+}
+
+/* ---------------------------------------------------------------------
+   MOST POPULAR PRICING CARD: SHOW CONTENT WITHOUT CLICKING
+--------------------------------------------------------------------- */
+.seo-pricing-grid {
+    align-items: stretch !important;
+    overflow: visible !important;
+}
+
+.seo-price-card,
+.seo-popular-card,
+.popular-card {
+    position: relative;
+    height: auto;
+    overflow: visible !important;
+}
+
+.seo-popular-card,
+.popular-card {
+    transform: none !important;
+    border: 2px solid #10B77F !important;
+    box-shadow: 0 8px 22px rgba(16, 183, 127, 0.14) !important;
+}
+
+.seo-popular-card:hover,
+.popular-card:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 10px 24px rgba(16, 183, 127, 0.18) !important;
+}
+
+.seo-popular-label,
+.popular-label,
+.popular-badge {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    width: 100%;
+    min-height: 32px;
+    align-items: center;
+    justify-content: center;
+    background: #10B77F !important;
+    color: #FFFFFF !important;
+    z-index: 5;
+}
+
+.seo-price-card .seo-plan-header,
+.seo-price-card .seo-plan-features,
+.seo-price-card .seo-feature,
+.seo-price-card .seo-plan-price,
+.seo-price-card .seo-per-placement,
+.seo-price-card .seo-plan-button,
+.seo-popular-card .seo-plan-header,
+.seo-popular-card .seo-plan-features,
+.seo-popular-card .seo-feature,
+.seo-popular-card .seo-plan-price,
+.seo-popular-card .seo-per-placement,
+.seo-popular-card .seo-plan-button {
+    visibility: visible !important;
+    opacity: 1 !important;
+    max-height: none !important;
+}
+
+.seo-price-card .seo-plan-features,
+.seo-popular-card .seo-plan-features {
+    display: flex !important;
+    flex-direction: column;
+    overflow: visible !important;
+}
+
+.seo-price-card .seo-feature,
+.seo-popular-card .seo-feature {
+    display: flex !important;
+}
+
+.seo-price-card .seo-plan-button,
+.seo-popular-card .seo-plan-button {
+    display: flex !important;
+    background: #10B77F !important;
+    color: #FFFFFF !important;
+}
+
+@media (max-width: 650px) {
+    .seo-popular-card,
+    .popular-card,
+    .seo-popular-card:hover,
+    .popular-card:hover {
+        transform: none !important;
+    }
+}
+
+/* ---------------------------------------------------------------------
+   ALL FOOTERS: SAME GREEN BACKGROUND AND WHITE TEXT
+--------------------------------------------------------------------- */
+footer,
+.footer,
+.main-footer,
+.linkify-footer,
+#footer {
+    background: #10B77F !important;
+    background-color: #10B77F !important;
+    color: #FFFFFF !important;
+}
+
+/* Footer decorative waves and top shapes */
+footer::before,
+footer::after,
+.footer::before,
+.footer::after,
+.main-footer::before,
+.main-footer::after,
+.linkify-footer::before,
+.linkify-footer::after,
+.footer-wave,
+.footer-wave path {
+    background: #10B77F !important;
+    fill: #10B77F !important;
+}
+
+/* Footer headings */
+footer h1,
+footer h2,
+footer h3,
+footer h4,
+.footer h1,
+.footer h2,
+.footer h3,
+.footer h4,
+.main-footer h1,
+.main-footer h2,
+.main-footer h3,
+.main-footer h4,
+.linkify-footer h1,
+.linkify-footer h2,
+.linkify-footer h3,
+.linkify-footer h4,
+#footer h1,
+#footer h2,
+#footer h3,
+#footer h4 {
+    color: #FFFFFF !important;
+    font-size: 18px !important;
+}
+
+/* Footer body copy, links, labels and contact details */
+footer p,
+footer li,
+footer a,
+footer span,
+footer strong,
+footer small,
+footer label,
+footer address,
+.footer p,
+.footer li,
+.footer a,
+.footer span,
+.footer strong,
+.footer small,
+.main-footer p,
+.main-footer li,
+.main-footer a,
+.main-footer span,
+.main-footer strong,
+.main-footer small,
+.linkify-footer p,
+.linkify-footer li,
+.linkify-footer a,
+.linkify-footer span,
+.linkify-footer strong,
+.linkify-footer small,
+#footer p,
+#footer li,
+#footer a,
+#footer span,
+#footer strong,
+#footer small {
+    color: #FFFFFF !important;
+    font-size: 14px !important;
+    line-height: 1.75;
+}
+
+/* Footer brand names */
+footer .footer-logo,
+footer .footer-brand,
+.footer .footer-logo,
+.main-footer .footer-logo,
+.main-footer .footer-brand,
+.linkify-footer .footer-logo,
+.linkify-footer .footer-brand {
+    color: #FFFFFF !important;
+    font-size: 21px !important;
+}
+
+/* Footer icons and icon containers */
+footer [class*="icon"],
+.footer [class*="icon"],
+.main-footer [class*="icon"],
+.linkify-footer [class*="icon"],
+#footer [class*="icon"],
+footer .footer-socials a,
+.footer .footer-socials a,
+.main-footer .footer-socials a,
+.linkify-footer .footer-socials a {
+    background: #10B77F !important;
+    background-color: #10B77F !important;
+    color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+}
+
+footer [class*="icon"] i,
+footer [class*="icon"] svg,
+footer [class*="icon"] svg *,
+.footer [class*="icon"] i,
+.footer [class*="icon"] svg,
+.footer [class*="icon"] svg *,
+.main-footer [class*="icon"] i,
+.main-footer [class*="icon"] svg,
+.main-footer [class*="icon"] svg *,
+.linkify-footer [class*="icon"] i,
+.linkify-footer [class*="icon"] svg,
+.linkify-footer [class*="icon"] svg *,
+#footer [class*="icon"] i,
+#footer [class*="icon"] svg,
+#footer [class*="icon"] svg *,
+footer .footer-socials a i,
+footer .footer-socials a svg,
+footer .footer-socials a svg * {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+    stroke: #FFFFFF !important;
+}
+
+/* Footer social circles */
+footer .footer-socials a,
+footer .social-links a,
+.footer .footer-socials a,
+.footer .social-links a,
+.main-footer .footer-socials a,
+.main-footer .social-links a,
+.linkify-footer .footer-socials a,
+.linkify-footer .social-links a {
+    background: #10B77F !important;
+    color: #FFFFFF !important;
+    border: 1px solid #FFFFFF !important;
+}
+
+/* Footer bottom and copyright */
+footer .footer-bottom,
+footer .footer-bottom p,
+.footer .footer-bottom,
+.footer .footer-bottom p,
+.main-footer .footer-bottom,
+.main-footer .footer-bottom p,
+.linkify-footer .footer-bottom,
+.linkify-footer .footer-bottom p,
+#footer .footer-bottom,
+#footer .footer-bottom p {
+    color: #FFFFFF !important;
+    font-size: 13px !important;
+    border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+/* Footer marketplace/platform buttons */
+footer .footer-marketplaces a,
+footer .footer-platforms a,
+footer .platform-button,
+footer .fiverr-button,
+footer .upwork-button,
+footer .fiverr-btn,
+footer .upwork-btn,
+.footer .footer-marketplaces a,
+.footer .footer-platforms a,
+.main-footer .footer-marketplaces a,
+.main-footer .footer-platforms a,
+.linkify-footer .footer-marketplaces a,
+.linkify-footer .footer-platforms a {
+    background: #10B77F !important;
+    color: #FFFFFF !important;
+    border: 1px solid #FFFFFF !important;
+}
+
+/* Footer mobile text stays readable */
+@media (max-width: 650px) {
+    footer p,
+    footer li,
+    footer a,
+    .footer p,
+    .footer li,
+    .footer a,
+    .main-footer p,
+    .main-footer li,
+    .main-footer a,
+    .linkify-footer p,
+    .linkify-footer li,
+    .linkify-footer a,
+    #footer p,
+    #footer li,
+    #footer a {
+        font-size: 13px !important;
+    }
+
+    footer h3,
+    .footer h3,
+    .main-footer h3,
+    .linkify-footer h3,
+    #footer h3 {
+        font-size: 16px !important;
+    }
+}
+
+/* ---------------------------------------------------------------------
+   HOMEPAGE 3D DASHBOARD: SLIGHTLY SMALLER, NO INTERNAL SCROLLBAR
+   The normal page scrolling remains enabled.
+--------------------------------------------------------------------- */
+.linkify-hero .hero-right {
+    height: 340px !important;
+    overflow: hidden !important;
+}
+
+.linkify-hero .yellow-circle {
+    width: 290px !important;
+    height: 290px !important;
+}
+
+.linkify-hero .dashboard-image {
+    width: 275px !important;
+    height: 175px !important;
+    overflow: hidden !important;
+}
+
+.linkify-hero .dashboard-metrics {
+    height: 39px !important;
+}
+
+.linkify-hero .chart-area {
+    height: 75px !important;
+    overflow: hidden !important;
+}
+
+.linkify-hero .order-card {
+    min-width: 82px !important;
+    padding: 6px !important;
+    gap: 7px !important;
+}
+
+.linkify-hero .order-icon {
+    width: 21px !important;
+    height: 27px !important;
+    font-size: 14px !important;
+}
+
+.linkify-hero .new-orders {
+    top: 8px !important;
+    left: 0 !important;
+}
+
+.linkify-hero .total-orders {
+    right: 0 !important;
+    bottom: 35px !important;
+}
+
+@media (max-width: 760px) {
+    .linkify-hero .hero-right {
+        height: 275px !important;
+        overflow: hidden !important;
+    }
+
+    .linkify-hero .yellow-circle {
+        width: 225px !important;
+        height: 225px !important;
+    }
+
+    .linkify-hero .dashboard-image {
+        width: min(255px, 82%) !important;
+        height: 165px !important;
+    }
+
+    .linkify-hero .dashboard-metrics {
+        height: 36px !important;
+    }
+
+    .linkify-hero .chart-area {
+        height: 68px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .linkify-hero .hero-right {
+        height: 245px !important;
+    }
+
+    .linkify-hero .yellow-circle {
+        width: 205px !important;
+        height: 205px !important;
+    }
+
+    .linkify-hero .dashboard-image {
+        width: min(235px, 80%) !important;
+        height: 155px !important;
+    }
+
+    .linkify-hero .order-card {
+        transform: scale(.86);
+    }
+}
+
+/* =====================================================================
+   LINKIFY FINAL CORRECTIONS
+   - Header and logo background remain white
+   - Logo and homepage image slightly larger
+   - Most Popular pricing card content stays visible without clicking
+   - Every footer uses the same green and white styling
+   - Footer typography is slightly larger
+   Existing layout, font family, and main page styling are preserved.
+===================================================================== */
+
+/* ---------------------------------------------------------------------
+   HEADER AND LOGO: KEEP WHITE
+--------------------------------------------------------------------- */
+header,
+.site-header,
+.linkify-header,
+.premium-header,
+.main-header,
+.header,
+#site-header,
+#main-header,
+.linkify-header .linkify-nav,
+.premium-header .premium-nav-container,
+.site-header .header-container {
+    background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+}
+
+.linkify-header .linkify-logo,
+.linkify-header .linkify-logo-icon,
+.premium-header .premium-logo,
+.site-header .brand-logo {
+    background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+}
+
+/* Slightly increase the actual header logo image, without changing its artwork. */
+.linkify-logo-icon {
+    width: 52px !important;
+    height: 52px !important;
+    max-width: 52px !important;
+    object-fit: contain !important;
+    background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+}
+
+/* Increase the homepage About image slightly while keeping it responsive. */
+.about-section .about-image-wrapper {
+    max-width: 430px !important;
+}
+
+.about-section .about-image {
+    height: 290px !important;
+}
+
+.about-section .about-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+@media (max-width: 768px) {
+    .linkify-logo-icon {
+        width: 46px !important;
+        height: 46px !important;
+        max-width: 46px !important;
+    }
+
+    .about-section .about-image-wrapper {
+        max-width: 420px !important;
+    }
+
+    .about-section .about-image {
+        height: 275px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-section .about-image {
+        height: 245px !important;
+    }
+}
+
+/* ---------------------------------------------------------------------
+   MOST POPULAR PRICING CARD: FULL DETAILS VISIBLE WITHOUT CLICKING
+--------------------------------------------------------------------- */
+.seo-pricing-grid {
+    align-items: stretch !important;
+    overflow: visible !important;
+}
+
+.seo-price-card,
+.seo-popular-card,
+.popular-card {
+    height: auto !important;
+    overflow: visible !important;
+}
+
+.seo-popular-card,
+.popular-card {
+    transform: none !important;
+    border-color: #10B77F !important;
+    box-shadow: 0 8px 22px rgba(16, 183, 127, 0.14) !important;
+}
+
+.seo-popular-card:hover,
+.popular-card:hover {
+    transform: translateY(-3px) !important;
+}
+
+.seo-popular-label,
+.popular-label,
+.popular-badge {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    width: 100% !important;
+    min-height: 32px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: #10B77F !important;
+    color: #FFFFFF !important;
+    z-index: 5;
+}
+
+.seo-popular-card .seo-plan-header,
+.seo-popular-card .seo-plan-features,
+.seo-popular-card .seo-feature,
+.seo-popular-card .seo-plan-price,
+.seo-popular-card .seo-per-placement,
+.seo-popular-card .seo-plan-button,
+.popular-card .package-features,
+.popular-card .package-features li,
+.popular-card .package-button {
+    visibility: visible !important;
+    opacity: 1 !important;
+    max-height: none !important;
+}
+
+.seo-popular-card .seo-plan-header {
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+}
+
+.seo-popular-card .seo-plan-features {
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+    overflow: visible !important;
+}
+
+.seo-popular-card .seo-feature {
+    display: flex !important;
+    height: auto !important;
+}
+
+.seo-popular-card .seo-plan-price,
+.seo-popular-card .seo-per-placement {
+    display: block !important;
+}
+
+.seo-popular-card .seo-plan-button,
+.popular-card .package-button {
+    display: flex !important;
+    background: #10B77F !important;
+    color: #FFFFFF !important;
+}
+
+@media (max-width: 650px) {
+    .seo-popular-card,
+    .popular-card,
+    .seo-popular-card:hover,
+    .popular-card:hover {
+        transform: none !important;
+    }
+}
+
+/* ---------------------------------------------------------------------
+   ALL FOOTER TYPES USED IN THIS STYLESHEET
+   Includes standard, premium, SEO, and Linkify footer variants.
+--------------------------------------------------------------------- */
+footer,
+.footer,
+.main-footer,
+.linkify-footer,
+.premium-footer,
+.premium-main-footer,
+.seo-footer,
+#footer {
+    background: #10B77F !important;
+    background-color: #10B77F !important;
+    color: #FFFFFF !important;
+}
+
+/* Footer top waves and decorative backgrounds */
+footer::before,
+footer::after,
+.footer::before,
+.footer::after,
+.main-footer::before,
+.main-footer::after,
+.linkify-footer::before,
+.linkify-footer::after,
+.premium-main-footer::before,
+.premium-main-footer::after,
+.footer-wave,
+.footer-wave path,
+.seo-footer-wave,
+.seo-footer-wave svg,
+.seo-footer-wave svg path {
+    background: #10B77F !important;
+    fill: #10B77F !important;
+}
+
+/* Keep all footer copy and links white, including the page-specific variants. */
+footer :is(h1, h2, h3, h4, p, a, span, strong, small, li, label, address),
+.footer :is(h1, h2, h3, h4, p, a, span, strong, small, li, label, address),
+.main-footer :is(h1, h2, h3, h4, p, a, span, strong, small, li, label, address),
+.linkify-footer :is(h1, h2, h3, h4, p, a, span, strong, small, li, label, address),
+.premium-footer :is(h1, h2, h3, h4, p, a, span, strong, small, li, label, address),
+.premium-main-footer :is(h1, h2, h3, h4, p, a, span, strong, small, li, label, address),
+.seo-footer :is(h1, h2, h3, h4, p, a, span, strong, small, li, label, address),
+#footer :is(h1, h2, h3, h4, p, a, span, strong, small, li, label, address) {
+    color: #FFFFFF !important;
+}
+
+/* Footer headings: a little larger */
+footer h1,
+footer h2,
+footer h3,
+footer h4,
+.footer h1,
+.footer h2,
+.footer h3,
+.footer h4,
+.main-footer h1,
+.main-footer h2,
+.main-footer h3,
+.main-footer h4,
+.linkify-footer h1,
+.linkify-footer h2,
+.linkify-footer h3,
+.linkify-footer h4,
+.premium-footer h1,
+.premium-footer h2,
+.premium-footer h3,
+.premium-footer h4,
+.premium-main-footer h1,
+.premium-main-footer h2,
+.premium-main-footer h3,
+.premium-main-footer h4,
+.seo-footer h1,
+.seo-footer h2,
+.seo-footer h3,
+.seo-footer h4,
+#footer h1,
+#footer h2,
+#footer h3,
+#footer h4 {
+    color: #FFFFFF !important;
+    font-size: 17px !important;
+}
+
+/* Footer body text and links: slightly larger than the original small text. */
+footer p,
+footer li,
+footer a,
+.footer p,
+.footer li,
+.footer a,
+.main-footer p,
+.main-footer li,
+.main-footer a,
+.linkify-footer p,
+.linkify-footer li,
+.linkify-footer a,
+.premium-footer p,
+.premium-footer li,
+.premium-footer a,
+.premium-main-footer p,
+.premium-main-footer li,
+.premium-main-footer a,
+.seo-footer p,
+.seo-footer li,
+.seo-footer a,
+#footer p,
+#footer li,
+#footer a {
+    color: #FFFFFF !important;
+    font-size: 13px !important;
+    line-height: 1.75;
+}
+
+/* Brand names in footers */
+footer .footer-logo,
+footer .footer-brand,
+.footer .footer-logo,
+.main-footer .footer-logo,
+.main-footer .footer-brand,
+.linkify-footer .footer-logo,
+.linkify-footer .footer-brand,
+.premium-footer .premium-logo,
+.premium-main-footer .premium-footer-logo,
+.seo-footer .seo-footer-logo {
+    color: #FFFFFF !important;
+    font-size: 20px !important;
+}
+
+/* Small contact labels */
+.footer-info span,
+.footer-contact-row small,
+.footer-contact-item small,
+.seo-footer-contact small,
+.premium-footer-contact small,
+footer small,
+.main-footer small,
+.linkify-footer small,
+.premium-main-footer small,
+.seo-footer small {
+    color: #FFFFFF !important;
+    font-size: 11px !important;
+}
+
+/* Footer icon containers and social icon circles */
+footer [class*="icon"],
+.footer [class*="icon"],
+.main-footer [class*="icon"],
+.linkify-footer [class*="icon"],
+.premium-footer [class*="icon"],
+.premium-main-footer [class*="icon"],
+.seo-footer [class*="icon"],
+.seo-footer .seo-contact-circle,
+.seo-footer .seo-footer-socials a,
+.premium-main-footer .premium-social-links a,
+footer .footer-socials a,
+footer .social-links a {
+    background: #10B77F !important;
+    background-color: #10B77F !important;
+    color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+}
+
+footer [class*="icon"] i,
+footer [class*="icon"] svg,
+footer [class*="icon"] svg *,
+.footer [class*="icon"] i,
+.footer [class*="icon"] svg,
+.footer [class*="icon"] svg *,
+.main-footer [class*="icon"] i,
+.main-footer [class*="icon"] svg,
+.main-footer [class*="icon"] svg *,
+.linkify-footer [class*="icon"] i,
+.linkify-footer [class*="icon"] svg,
+.linkify-footer [class*="icon"] svg *,
+.premium-footer [class*="icon"] i,
+.premium-footer [class*="icon"] svg,
+.premium-footer [class*="icon"] svg *,
+.premium-main-footer [class*="icon"] i,
+.premium-main-footer [class*="icon"] svg,
+.premium-main-footer [class*="icon"] svg *,
+.seo-footer [class*="icon"] i,
+.seo-footer [class*="icon"] svg,
+.seo-footer [class*="icon"] svg *,
+.seo-footer .seo-footer-socials a svg * {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+    stroke: #FFFFFF !important;
+}
+
+/* Specific social link wrappers used by the different footer templates */
+.footer-socials a,
+.social-links a,
+.premium-social-links a,
+.seo-footer-socials a {
+    background: #10B77F !important;
+    color: #FFFFFF !important;
+    border: 1px solid #FFFFFF !important;
+}
+
+/* Footer bottom rows and copyright */
+.footer-bottom,
+.premium-footer-bottom,
+.premium-copyright,
+.seo-footer-bottom,
+.linkify-footer .footer-bottom {
+    border-top-color: rgba(255, 255, 255, 0.45) !important;
+    color: #FFFFFF !important;
+}
+
+.footer-bottom p,
+.premium-footer-bottom p,
+.premium-copyright,
+.premium-footer-bottom-links a,
+.seo-footer-bottom p {
+    color: #FFFFFF !important;
+    font-size: 12px !important;
+}
+
+/* Marketplace and platform links in every footer */
+.footer-marketplaces a,
+.footer-platforms a,
+.platform-button,
+.fiverr-button,
+.upwork-button,
+.fiverr-btn,
+.upwork-btn,
+.premium-footer .footer-platforms a,
+.seo-footer-platform {
+    background: #10B77F !important;
+    color: #FFFFFF !important;
+    border: 1px solid #FFFFFF !important;
+}
+
+.footer-marketplaces a span,
+.footer-platforms a span,
+.premium-footer .footer-platforms a span,
+.seo-footer-platform span {
+    color: #FFFFFF !important;
+}
+
+/* Responsive footer typography */
+@media (max-width: 650px) {
+    footer p,
+    footer li,
+    footer a,
+    .footer p,
+    .footer li,
+    .footer a,
+    .main-footer p,
+    .main-footer li,
+    .main-footer a,
+    .linkify-footer p,
+    .linkify-footer li,
+    .linkify-footer a,
+    .premium-footer p,
+    .premium-footer li,
+    .premium-footer a,
+    .premium-main-footer p,
+    .premium-main-footer li,
+    .premium-main-footer a,
+    .seo-footer p,
+    .seo-footer li,
+    .seo-footer a,
+    #footer p,
+    #footer li,
+    #footer a {
+        font-size: 12.5px !important;
+    }
+
+    footer h3,
+    .footer h3,
+    .main-footer h3,
+    .linkify-footer h3,
+    .premium-footer h3,
+    .premium-main-footer h3,
+    .seo-footer h3,
+    #footer h3 {
+        font-size: 16px !important;
+    }
+}
+
+/* =====================================================================
+   LINKIFY HEADER AND IMAGE SIZE UPDATE
+   Header background: brand green
+   Header navigation text: white
+   Logo image background: white
+   Homepage image: larger and responsive
+   ===================================================================== */
+
+/* All main page headers use the Linkify green brand color. */
+header,
+.site-header,
+.linkify-header,
+.premium-header,
+.main-header,
+#site-header,
+#main-header {
+    background: #10B77F !important;
+    background-color: #10B77F !important;
+    border-top-color: #10B77F !important;
+    border-bottom-color: #10B77F !important;
+}
+
+/* Header inner wrappers should not create a separate white strip. */
+.site-header .header-container,
+.linkify-header .linkify-nav,
+.premium-header .premium-nav-container,
+.main-header .header-container {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+/* Header logo wordmark remains readable on the green header. */
+.linkify-header .linkify-logo,
+.linkify-header .logo-text,
+.site-header .brand-logo,
+.premium-header .premium-logo,
+.main-header .brand-logo {
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #FFFFFF !important;
+}
+
+/* Keep the logo image itself on a white background. */
+.linkify-header .linkify-logo-icon,
+.linkify-logo-icon,
+.site-header .brand-icon,
+.premium-header .premium-logo-icon,
+.main-header .brand-icon {
+    background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+    color: #10B77F !important;
+    border-radius: 8px;
+    object-fit: contain !important;
+}
+
+/* Make the header logo image slightly larger. */
+.linkify-header .linkify-logo-icon,
+.linkify-logo-icon {
+    width: 60px !important;
+    height: 60px !important;
+    max-width: 60px !important;
+    flex: 0 0 60px !important;
+}
+
+/* Keep the Linkify header tall enough for the larger logo. */
+.linkify-header {
+    height: 78px !important;
+    min-height: 78px !important;
+}
+
+.linkify-header .linkify-nav {
+    height: 100% !important;
+}
+
+/* Main navigation text turns white on the green header. */
+.linkify-header .linkify-navigation > a,
+.linkify-header .nav-dropdown > a,
+.site-header .main-nav > a,
+.premium-header .premium-navigation > a,
+.premium-header .premium-dropdown > a,
+.main-header .main-nav > a,
+header .main-nav > a,
+header .linkify-navigation > a {
+    color: #FFFFFF !important;
+}
+
+/* Navigation hover and active states stay white for contrast. */
+.linkify-header .linkify-navigation > a:hover,
+.linkify-header .linkify-navigation > a.active,
+.linkify-header .nav-dropdown > a:hover,
+.site-header .main-nav > a:hover,
+.site-header .main-nav > a.active,
+.premium-header .premium-navigation > a:hover,
+.premium-header .premium-navigation > a.active,
+.main-header .main-nav > a:hover,
+.main-header .main-nav > a.active {
+    color: #FFFFFF !important;
+    opacity: 0.82;
+}
+
+/* Mobile menu icon remains visible on green. */
+.linkify-header .mobile-menu,
+.site-header .menu-toggle,
+.premium-header .premium-mobile-menu,
+.main-header .menu-toggle {
+    color: #FFFFFF !important;
+    background: transparent !important;
+    border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+/* Dropdown panels remain white, with dark readable menu links. */
+.linkify-header .dropdown-menu,
+.site-header .dropdown-menu,
+.premium-header .premium-dropdown-menu,
+.main-header .dropdown-menu {
+    background: #FFFFFF !important;
+    border: 1px solid #E8EDF2 !important;
+}
+
+.linkify-header .dropdown-menu a,
+.site-header .dropdown-menu a,
+.premium-header .premium-dropdown-menu a,
+.main-header .dropdown-menu a {
+    color: #202B40 !important;
+}
+
+.linkify-header .dropdown-menu a:hover,
+.site-header .dropdown-menu a:hover,
+.premium-header .premium-dropdown-menu a:hover,
+.main-header .dropdown-menu a:hover {
+    color: #10B77F !important;
+    background: #F0FBF6 !important;
+}
+
+/* Increase the homepage About photo without cropping its container. */
+.about-section .about-image-wrapper {
+    max-width: 470px !important;
+}
+
+.about-section .about-image {
+    width: 100% !important;
+    height: 320px !important;
+}
+
+.about-section .about-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+/* Keep larger header logo and photo responsive on tablets. */
+@media (max-width: 768px) {
+    .linkify-header {
+        height: 72px !important;
+        min-height: 72px !important;
+    }
+
+    .linkify-logo-icon,
+    .linkify-header .linkify-logo-icon {
+        width: 54px !important;
+        height: 54px !important;
+        max-width: 54px !important;
+        flex-basis: 54px !important;
+    }
+
+    .about-section .about-image-wrapper {
+        max-width: 440px !important;
+    }
+
+    .about-section .about-image {
+        height: 300px !important;
+    }
+}
+
+/* Mobile header and image sizes. */
+@media (max-width: 480px) {
+    .linkify-header {
+        height: 68px !important;
+        min-height: 68px !important;
+    }
+
+    .linkify-logo-icon,
+    .linkify-header .linkify-logo-icon {
+        width: 50px !important;
+        height: 50px !important;
+        max-width: 50px !important;
+        flex-basis: 50px !important;
+    }
+
+    .about-section .about-image-wrapper {
+        max-width: 100% !important;
+    }
+
+    .about-section .about-image {
+        height: 275px !important;
     }
 }
