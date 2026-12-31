@@ -26,7 +26,11 @@ body {
     line-height: 1.6;
 }
 
-
+.script-line {
+    font: italic 30px Georgia, serif;
+    color: #888a90;
+    margin: 22px 0 2px;
+}
 .linkify-logo {
     display: inline-flex;
     align-items: center;
