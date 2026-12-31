@@ -1422,6 +1422,27 @@ window.addEventListener("scroll", function () {
         header.classList.toggle("scrolled", window.scrollY > 50);
     }
 });
+    // Services Dropdown
+const servicesToggle = document.getElementById("servicesToggle");
+const servicesDropdown = document.getElementById("servicesDropdown");
+
+if (servicesToggle && servicesDropdown) {
+
+    servicesToggle.addEventListener("click", function (e) {
+        e.stopPropagation();
+
+        const parent = servicesToggle.closest(".nav-dropdown");
+        parent.classList.toggle("open");
+    });
+
+    document.addEventListener("click", function (e) {
+        const parent = servicesToggle.closest(".nav-dropdown");
+
+        if (!parent.contains(e.target)) {
+            parent.classList.remove("open");
+        }
+    });
+}
 </script>
 
 
