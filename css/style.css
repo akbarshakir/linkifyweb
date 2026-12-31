@@ -52,7 +52,7 @@
 .dropdown-toggle {
     background: transparent;
     border: none;
-    color: inherit;
+    color: white;
     font-family: inherit;
     font-size: inherit;
     font-weight: 700;
@@ -94,7 +94,7 @@
 
 .dropdown-menu a {
     display: block;
-    color: #222222 !important;
+    color: wh !important;
     padding: 12px 15px;
     text-decoration: none;
     font-size: 14px;
@@ -133,6 +133,23 @@
         color: #ffffff !important;
         text-align: center;
     }
+}
+/* Services Dropdown Blue Background */
+.linkify-navigation .dropdown-menu {
+    background-color: #007BFF !important;
+    border: none !important;
+}
+
+/* Dropdown Text White */
+.linkify-navigation .dropdown-menu a {
+    color: #ffffff !important;
+    background-color: transparent !important;
+}
+
+/* Hover Effect */
+.linkify-navigation .dropdown-menu a:hover {
+    background-color: #0056b3 !important;
+    color: #ffffff !important;
 }
 * {
     margin: 0;
