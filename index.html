@@ -28,12 +28,15 @@
 
         <nav class="linkify-navigation" id="navigation">
             <a class="active" href="#home">Home</a>
-            <div class="nav-dropdown">
-                <a>Services ⌄</a>
-                <div class="dropdown-menu">
-                     <a href="seo.html">SEO Service</a>
-                </div>
-            </div>
+           <div class="nav-dropdown">
+    <button class="dropdown-toggle" id="servicesToggle" type="button">
+        Services <span class="dropdown-arrow">⌄</span>
+    </button>
+
+    <div class="dropdown-menu" id="servicesDropdown">
+        <a href="seo.html">SEO Service</a>
+    </div>
+</div>
             <a href="about.html">About Us</a>
             <a href="team.html">Team</a>
             <a href="reviews.html">Reviews</a>
