@@ -31,6 +31,109 @@
 .linkify-header.scrolled .linkify-navigation a {
     color: #ffffff !important;
 }
+/* SERVICES DROPDOWN FIX */
+
+.linkify-header {
+    overflow: visible !important;
+    z-index: 9999;
+}
+
+.linkify-navigation {
+    overflow: visible !important;
+}
+
+.nav-dropdown {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    height: 100%;
+}
+
+.dropdown-toggle {
+    background: transparent;
+    border: none;
+    color: inherit;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 12px 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.dropdown-arrow {
+    font-size: 14px;
+    transition: transform 0.3s ease;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background: #ffffff;
+    padding: 8px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    z-index: 10000;
+    border: 1px solid #eeeeee;
+}
+
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu,
+.nav-dropdown.open .dropdown-menu {
+    display: block;
+}
+
+.nav-dropdown.open .dropdown-arrow {
+    transform: rotate(180deg);
+}
+
+.dropdown-menu a {
+    display: block;
+    color: #222222 !important;
+    padding: 12px 15px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+.dropdown-menu a:hover {
+    background: #eef8ff;
+    color: #007BFF !important;
+}
+
+/* Mobile Dropdown */
+
+@media (max-width: 768px) {
+    .nav-dropdown {
+        display: block;
+        width: 100%;
+    }
+
+    .dropdown-toggle {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .dropdown-menu {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+        border: none;
+        background: rgba(255,255,255,0.08);
+    }
+
+    .dropdown-menu a {
+        color: #ffffff !important;
+        text-align: center;
+    }
+}
 * {
     margin: 0;
     padding: 0;
