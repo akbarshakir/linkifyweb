@@ -10,7 +10,27 @@
     --white: #fff;
     --border: #e9edf3;
 }
+/* Header transition */
+.linkify-header {
+    transition: background-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
 
+/* Header background on scroll */
+.linkify-header.scrolled {
+    background-color: #007BFF !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo color on scroll */
+.linkify-header.scrolled .brand-logo {
+    color: #ffffff !important;
+}
+
+/* Navigation links color on scroll */
+.linkify-header.scrolled .linkify-navigation a {
+    color: #ffffff !important;
+}
 * {
     margin: 0;
     padding: 0;
@@ -7559,7 +7579,7 @@ a {
     border-radius: 50%;
 
     font-family: 'Manrope', sans-serif;
-    font-size: 13px;
+    font-size: 16px;
     font-weight: 900;
 
     transition: all .25s ease;
@@ -9201,15 +9221,15 @@ a {
 }
 
 .social-links a {
-    width: 28px;
-    height: 28px;
+    width: 30px;
+    height: 30px;
     background: #ffffff;
     color: #1688b8;
     display: flex;
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-    font-size: 11px;
+    font-size: 16px;
     font-weight: 800;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
 }
@@ -14781,14 +14801,14 @@ a {
 }
 
 .footer-socials a {
-    width: 23px;
-    height: 23px;
+    width: 30px;
+    height: 30px;
     display: grid;
     place-items: center;
     border-radius: 50%;
     background: #fff;
     color: #168ac1;
-    font-size: 10px;
+    font-size: 16px;
     font-weight: 800;
     text-decoration: none;
     box-shadow: 0 2px 5px #00000008;
